@@ -1,0 +1,31 @@
+-- TAWAF | طوف — Seed All 27 Egyptian Governorates & Core Categories (PostgreSQL)
+
+INSERT INTO governorates (slug, name_ar, name_en, region_ar, region_en, center_lat, center_lng) VALUES
+('cairo', 'القاهرة', 'Cairo', 'القاهرة الكبرى', 'Greater Cairo', 30.0444, 31.2357),
+('giza', 'الجيزة', 'Giza', 'القاهرة الكبرى', 'Greater Cairo', 29.9792, 31.1342),
+('qalyubia', 'القليوبية', 'Qalyubia', 'الدلتا', 'Nile Delta', 30.1792, 31.2056),
+('alexandria', 'الإسكندرية', 'Alexandria', 'الساحل الشمالي', 'Mediterranean Coast', 31.2001, 29.9187),
+('beheira', 'البحيرة', 'Beheira', 'الدلتا', 'Nile Delta', 31.0409, 30.4700),
+('matrouh', 'مطروح', 'Matrouh', 'الصحراء الغربية والساحل', 'Western Desert & Coast', 31.3543, 27.2373),
+('damietta', 'دمياط', 'Damietta', 'الدلتا', 'Nile Delta', 31.4175, 31.8144),
+('dakahlia', 'الدقهلية', 'Dakahlia', 'الدلتا', 'Nile Delta', 31.0409, 31.3785),
+('kafr-el-sheikh', 'كفر الشيخ', 'Kafr El-Sheikh', 'الدلتا', 'Nile Delta', 31.1107, 30.9388),
+('gharbia', 'الغربية', 'Gharbia', 'الدلتا', 'Nile Delta', 30.8754, 31.0335),
+('monufia', 'المنوفية', 'Monufia', 'الدلتا', 'Nile Delta', 30.5972, 30.9876),
+('sharqia', 'الشرقية', 'Sharqia', 'الدلتا', 'Nile Delta', 30.5877, 31.5020),
+('port-said', 'بورسعيد', 'Port Said', 'قناة السويس', 'Suez Canal', 31.2653, 32.3019),
+('ismailia', 'الإسماعيلية', 'Ismailia', 'قناة السويس', 'Suez Canal', 30.5965, 32.2715),
+('suez', 'السويس', 'Suez', 'قناة السويس', 'Suez Canal', 29.9668, 32.5498),
+('north-sinai', 'شمال سيناء', 'North Sinai', 'سيناء', 'Sinai', 31.1321, 33.8034),
+('south-sinai', 'جنوب سيناء', 'South Sinai', 'سيناء', 'Sinai', 28.5392, 33.9750),
+('fayoum', 'الفيوم', 'Fayoum', 'شمال الصعيد', 'Northern Upper Egypt', 29.3084, 30.8428),
+('beni-suef', 'بني سويف', 'Beni Suef', 'شمال الصعيد', 'Northern Upper Egypt', 29.0661, 31.0994),
+('minya', 'المنيا', 'Minya', 'شمال الصعيد', 'Northern Upper Egypt', 28.1099, 30.7503),
+('asyut', 'أسيوط', 'Asyut', 'وسط الصعيد', 'Central Upper Egypt', 27.1809, 31.1837),
+('sohag', 'سوهاج', 'Sohag', 'جنوب الصعيد', 'Southern Upper Egypt', 26.5591, 31.6957),
+('qena', 'قنا', 'Qena', 'جنوب الصعيد', 'Southern Upper Egypt', 26.1551, 32.7160),
+('luxor', 'الأقصر', 'Luxor', 'جنوب الصعيد', 'Southern Upper Egypt', 25.6872, 32.6396),
+('aswan', 'أسوان', 'Aswan', 'جنوب الصعيد', 'Southern Upper Egypt', 24.0889, 32.8998),
+('red-sea', 'البحر الأحمر', 'Red Sea', 'البحر الأحمر', 'Red Sea Coast', 26.0691, 34.2738),
+('new-valley', 'الوادي الجديد', 'New Valley', 'الصحراء الغربية', 'Western Desert', 25.4474, 30.5460)
+ON CONFLICT (slug) DO NOTHING;

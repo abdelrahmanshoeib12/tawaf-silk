@@ -1,0 +1,6 @@
+{
+  "name": "TAWAF | طوف",
+  "description": "منصة طوف لاكتشاف السياحة الريفية والبيئية والتراثية في مصر — TAWAF Rural Tourism Discovery Platform for Egypt",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

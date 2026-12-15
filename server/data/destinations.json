@@ -1,0 +1,4232 @@
+[
+  {
+    "slug": "tunis",
+    "governorate_slug": "fayoum",
+    "category_slug": "rural-villages",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.3972,
+    "longitude": 30.4919,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 1,
+    "display_order": 1,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "قرية تونس",
+        "location_label": "الفيوم · على بحيرة قارون",
+        "short_intro": "قرية الفخار: ورش مفتوحة للزوار، بيوت ضيافة صغيرة، وبحيرة قارون على بعد دقائق.",
+        "history_culture": "قرية صغيرة على الضفة الجنوبية لبحيرة قارون، اتعرفت بمدرسة الفخار اللي أسستها الفنانة إيفلين بوريه، وما زالت ورشها تستقبل اللي عايز يتفرج أو يجرّب العجلة بنفسه.\n\nبين الحقول وبيوت الطين مسارات مشي قصيرة، وعلى بعد دقائق البحيرة اللي بتستقبل طيور مهاجرة في الشتاء.",
+        "facilities": "بيوت ضيافة وفنادق صغيرة",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الليلة في بيت ضيافة: السعر يتأكد من المكان · ورشة فخار: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "ورشة فخار",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من القاهرة على طريق الفيوم الصحراوي، وبعد مدينة الفيوم نحو 25 كم غربًا حتى القرية. في ميكروباصات من موقف الفيوم، والأسهل عربية خاصة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Tunis Village",
+        "location_label": "Youssef El-Seddik, Fayoum",
+        "short_intro": "Renowned pottery and eco-craft village perched on a hillside overlooking Lake Qarun.",
+        "history_culture": "Renowned pottery and eco-craft village perched on a hillside overlooking Lake Qarun. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "ورشة فخار",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "فخار",
+      "بحيرة",
+      "طعام بيتي",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/tunis-1.jpg",
+        "alt_ar": "قرية تونس — صورة موثّقة 1",
+        "alt_en": "Tunis Village — verified photograph 1",
+        "author": "Summering2018",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%D8%A7%D8%AD%D8%AF%D9%89_%D9%88%D8%B1%D8%B4_%D8%B5%D9%86%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%AE%D8%B2%D9%81_%D8%A8%D9%82%D8%B1%D9%8A%D8%A9_%D8%AA%D9%88%D9%86%D8%B3_(_%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85_).jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/tunis-2.jpg",
+        "alt_ar": "قرية تونس — صورة موثّقة 2",
+        "alt_en": "Tunis Village — verified photograph 2",
+        "author": "Ahmed  Kassem",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pottery_Hands_in_mud.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "اكتشف قرية تونس — منصة حجز فلل في القرية (مش الموقع الرسمي)",
+        "source_url": "https://tunisvillage.com/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "اليوم السابع: أنشطة القرية وأسعارها (يونيو 2024)",
+        "source_url": "https://www.youm7.com/story/2024/6/27/%D9%82%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D9%8A%D9%88%D8%AC%D8%A7-%D9%88%D8%B1%D9%83%D9%88%D8%A8-%D8%A7%D9%84%D8%AE%D9%8A%D9%84-%D9%88%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85-%D9%85%D9%86-%D8%A3%D8%B9%D9%84%D9%89-%D8%AC%D8%A8%D9%84/6543239",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "siwa",
+    "governorate_slug": "matrouh",
+    "category_slug": "oases",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.2032,
+    "longitude": 25.5195,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 2,
+    "display_order": 2,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "واحة سيوة",
+        "location_label": "مطروح · الصحراء الغربية",
+        "short_intro": "واحة بين الرمال: عيون طبيعية، بساتين نخيل، وفنادق بيئية مبنية بالطين والملح.",
+        "history_culture": "واحة في الصحراء الغربية على بعد نحو 300 كم من ساحل البحر المتوسط، وأهلها أمازيغ بيتكلموا السيوية. حصن شالي القديم المبني بالكرشيف (ملح وطين) هو أشهر علامة فيها.\n\nفيها عيون طبيعية وبحيرات ملحية وجبل الموتى، والفنادق البيئية مبنية بالطين والملح على نفس طراز البيوت القديمة.",
+        "facilities": "فنادق بيئية وبيوت ضيافة سيوية",
+        "best_season": "من أكتوبر إلى مارس",
+        "price_display": "الليلة في فندق بيئي: السعر يتأكد من المكان · رحلة سفاري للصحراء الكبرى: السعر يتأكد من المنظم · دخول المواقع الأثرية: تعلنها وزارة السياحة في قائمة أسعار التذاكر",
+        "price_details": [
+          {
+            "label": "الليلة في فندق بيئي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري للصحراء الكبرى",
+            "value": "السعر يتأكد من المنظم"
+          },
+          {
+            "label": "دخول المواقع الأثرية",
+            "value": "تعلنها وزارة السياحة في قائمة أسعار التذاكر"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من مرسى مطروح على طريق سيوة نحو 300 كم، ومن القاهرة في حدود 8 إلى 10 ساعات بالعربية، أو رحلة داخلية لمطار مطروح ثم تكملة بالعربية.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Siwa Oasis",
+        "location_label": "Western Desert, Matrouh Governorate",
+        "short_intro": "Historic Amazigh desert oasis famed for salt lakes, natural springs, palm groves, and mud-salt kershef lodges.",
+        "history_culture": "Historic Amazigh desert oasis famed for salt lakes, natural springs, palm groves, and mud-salt kershef lodges. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في فندق بيئي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري للصحراء الكبرى",
+            "value": "السعر يتأكد من المنظم"
+          },
+          {
+            "label": "دخول المواقع الأثرية",
+            "value": "تعلنها وزارة السياحة في قائمة أسعار التذاكر"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "عيون",
+      "سفاري",
+      "آثار",
+      "غروب",
+      "حرف يدوية"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/siwa-1.jpg",
+        "alt_ar": "واحة سيوة — صورة موثّقة 1",
+        "alt_en": "Siwa Oasis — verified photograph 1",
+        "author": "Sara Nabih",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Siwa_oasis_from_the_top_of_shali_citadel.jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/siwa-2.jpg",
+        "alt_ar": "واحة سيوة — صورة موثّقة 2",
+        "alt_en": "Siwa Oasis — verified photograph 2",
+        "author": "ولاء",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shali_Fortress001.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "EgyptTravel: دليل واحة سيوة",
+        "source_url": "https://egypttravel.com/ar/siwa-oasis/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الهيئة العامة للاستعلامات: واحة سيوة",
+        "source_url": "https://sis.gov.eg/ar/%D9%85%D8%B5%D8%B1/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9/%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9/%D9%88%D8%A7%D8%AD%D8%A9-%D8%B3%D9%8A%D9%88%D8%A9/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "saint-catherine",
+    "governorate_slug": "south-sinai",
+    "category_slug": "nature-reserves",
+    "environment_type": "adventure",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.5559,
+    "longitude": 33.976,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 3,
+    "display_order": 3,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "سانت كاترين",
+        "location_label": "جنوب سيناء · وسط جبال سيناء",
+        "short_intro": "وادٍ جبلي حول دير قديم: مسارات مشي، بيوت ضيافة بدوية، وسماء صافية.",
+        "history_culture": "البلدة قايمة عند سفح جبل موسى، حواليها دير سانت كاترين المسجل في قائمة التراث العالمي، وأهلها من قبائل بدو سيناء.\n\nأشهر تجربة هناك هي طلوع جبل موسى ليلًا للوصول قبل الشروق، وبعدها بيوت الضيافة البدوية بتقدم أكل بيتي وشاي وأماكن للنوم بسيطة.",
+        "facilities": "بيوت ضيافة بدوية ومخيمات",
+        "best_season": "من أبريل إلى أكتوبر",
+        "price_display": "الليلة في بيت ضيافة بدوي: السعر يتأكد من المكان · مرشد لطلوع جبل موسى: السعر يتأكد من المرشد",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة بدوي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "مرشد لطلوع جبل موسى",
+            "value": "السعر يتأكد من المرشد"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من شرم الشيخ نحو 230 كم بالعربية (حوالي 3 ساعات) على طريق سانت كاترين، وفي باصات سياحية من شرم ودهب.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Saint Catherine",
+        "location_label": "High Mountains, South Sinai",
+        "short_intro": "Mountainous valley oasis surrounding the historic monastery with Bedouin gardens, trails, and clear night skies.",
+        "history_culture": "Mountainous valley oasis surrounding the historic monastery with Bedouin gardens, trails, and clear night skies. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة بدوي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "مرشد لطلوع جبل موسى",
+            "value": "السعر يتأكد من المرشد"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "مشي",
+      "دير",
+      "بيوت ضيافة",
+      "آثار",
+      "نجوم"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/saint-catherine-1.jpg",
+        "alt_ar": "سانت كاترين — صورة موثّقة 1",
+        "alt_en": "Saint Catherine — verified photograph 1",
+        "author": "Dr. Ondřej Havelka (cestovatel)",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_full_view_of_Saint_Catherine%27s_Monastery.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "EgyptTravel: الإقامة في سانت كاترين",
+        "source_url": "https://egypttravel.com/ar/st-catherine/where-to-stay/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "gharb-soheil",
+    "governorate_slug": "aswan",
+    "category_slug": "rural-villages",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 24.05,
+    "longitude": 32.865,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 4,
+    "display_order": 4,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "غرب سهيل",
+        "location_label": "أسوان · الضفة الغربية للنيل",
+        "short_intro": "قرية نوبية على النيل: بيوت ملوّنة، طعام نوبي، وفلوكة إلى السوق.",
+        "history_culture": "من التجمعات النوبية في أسوان، على سفح رملي غرب النيل، واتسمّت باسمها لأنها غرب جزيرة سهيل. اتأسست من نحو مية سنة مع بناء خزان أسوان القديم سنة 1902.\n\nالبيوت مطلية بكل الألوان، وأغلب الزيارات بتبدأ بفلوكة من كورنيش أسوان، وبعدها أكل نوبي وحرف يدوية من البلد.",
+        "facilities": "بيوت ضيافة نوبية",
+        "best_season": "من أكتوبر إلى مارس",
+        "price_display": "الليلة في بيت ضيافة: السعر يتأكد من المكان · فلوكة من كورنيش أسوان للقرية: السعر يتفق عليه مع المركب",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "فلوكة من كورنيش أسوان للقرية",
+            "value": "السعر يتفق عليه مع المركب"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من كورنيش أسوان بفلوكة أو مركب صغير عبر النيل، أو بالعربية من طريق السد العالي ثم الطريق الغربي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Gharb Soheil",
+        "location_label": "West Bank of the Nile, Aswan",
+        "short_intro": "Traditional Nubian village known for brightly painted domed homes, handicrafts, spices, and Nile feluccas.",
+        "history_culture": "Traditional Nubian village known for brightly painted domed homes, handicrafts, spices, and Nile feluccas. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "فلوكة من كورنيش أسوان للقرية",
+            "value": "السعر يتفق عليه مع المركب"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "بيوت ضيافة",
+      "طعام نوبي",
+      "فلوكة",
+      "حرف يدوية"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/gharb-soheil-1.jpg",
+        "alt_ar": "غرب سهيل — صورة موثّقة 1",
+        "alt_en": "Gharb Soheil — verified photograph 1",
+        "author": "Warren LeMay from Chicago, IL, United States",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nubian_House,_Nagaa_Suhayl_Gharb,_AG,_EGY_(48026553433).jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/gharb-soheil-2.jpg",
+        "alt_ar": "غرب سهيل — صورة موثّقة 2",
+        "alt_en": "Gharb Soheil — verified photograph 2",
+        "author": "Warren LeMay from Chicago, IL, United States",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nubian_House,_Nagaa_Suhayl_Gharb,_AG,_EGY_(48026554778).jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "ويكيبيديا العربية: غرب سهيل",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%B1%D8%A8_%D8%B3%D9%87%D9%8A%D9%84",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الجزيرة نت: غرب سهيل وجهة سياحية (مايو 2025)",
+        "source_url": "https://www.aljazeera.net/lifestyle/2025/5/12/%d8%a3%d9%84%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d9%86%d9%88%d8%a8%d8%a9-%d9%88%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%86%d9%8a%d9%84-%d9%83%d9%8a%d9%81-%d8%a3%d8%b5%d8%a8%d8%ad%d8%aa-%d8%ba%d8%b1%d8%a8",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "bawiti",
+    "governorate_slug": "giza",
+    "category_slug": "oases",
+    "environment_type": "adventure",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.3514,
+    "longitude": 28.8622,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 5,
+    "display_order": 5,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الباويطي",
+        "location_label": "الجيزة · قلب الواحات البحرية",
+        "short_intro": "أكبر بلاد الواحات البحرية: نقطة الانطلاق للصحراء السوداء والبيضاء، ونخيل وعيون.",
+        "history_culture": "الباويطي هي أكبر قرى الواحات البحرية ومركزها، وفيها معبد الإسكندر الأكبر ومقابر الجبانة اليونانية الرومانية، حواليها بساتين نخيل وعيون مياه دافية.\n\nأغلب رحلات الصحراء السوداء والبيضاء بتبدأ منها، وفيها متحف الواحات البحرية اللي فيه هيكل الديناصور.",
+        "facilities": "فنادق ومخيمات وبيوت ضيافة",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الليلة في فندق أو مخيم: السعر يتأكد من المكان · رحلة سفاري للصحراء البيضاء: السعر يتفق عليه مع المنظم",
+        "price_details": [
+          {
+            "label": "الليلة في فندق أو مخيم",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري للصحراء البيضاء",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من القاهرة على طريق الواحات البحرية، رحلة عربية في حدود 4 ساعات، وفي باصات من موقف الجيزة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Bawiti (Bahariya Oasis)",
+        "location_label": "Bahariya Oasis, Giza Governorate",
+        "short_intro": "Largest town of Bahariya Oasis, gateway to the Black and White Deserts with thermal springs and palm groves.",
+        "history_culture": "Largest town of Bahariya Oasis, gateway to the Black and White Deserts with thermal springs and palm groves. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في فندق أو مخيم",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري للصحراء البيضاء",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "واحة",
+      "سفاري",
+      "آثار",
+      "عيون"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/bawiti-1.jpg",
+        "alt_ar": "الباويطي — صورة موثّقة 1",
+        "alt_en": "Al-Bawiti (Bahariya Oasis) — verified photograph 1",
+        "author": "Nomo michael hoefner / http://www.zwo5.de",
+        "license": "CC BY-SA 2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bawiti-workaday.jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/bawiti-2.jpg",
+        "alt_ar": "الباويطي — صورة موثّقة 2",
+        "alt_en": "Al-Bawiti (Bahariya Oasis) — verified photograph 2",
+        "author": "Viktor Lazić",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Alexander_the_Great,_Bahariya_Oasis,_Egypt,_01.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "GizaTravel: الباويطي والبلدة القديمة",
+        "source_url": "https://gizatravel.com/ar/landmarks/bawiti-town-bahariya-ar/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "محافظة الجيزة: منطقة الواحات البحرية",
+        "source_url": "http://giza.gov.eg/Tourism1/Monuments/Oasis/default.aspx",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "qasr-dakhla",
+    "governorate_slug": "new-valley",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.6967,
+    "longitude": 28.8842,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 6,
+    "display_order": 6,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "قرية القصر",
+        "location_label": "الوادي الجديد · واحة الداخلة",
+        "short_intro": "بلدة طينية قديمة في الداخلة: منازل بتراث معماري إسلامي ومعبد روماني على طرفها.",
+        "history_culture": "بلدة أثرية في واحة الداخلة، بيوتها مبنية بالطين وبقباب وطرق سقاية قديمة، وفيها مسجد من أقدم مساجد الوادي، وبيوصفها الدليل الأثري الرسمي كمدينة متحف مفتوح.\n\nعلى طرف البلدة معبد دير الحجر الروماني، ومحيطها بساتين نخيل وأراضي زراعة على مياه العيون.",
+        "facilities": "بيوت ضيافة وفنادق بيئية في الداخلة",
+        "best_season": "من نوفمبر إلى فبراير",
+        "price_display": "تذكرة مدينة القصر الأثرية50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)مواعيد الزيارةمن 8 صباحًا إلى 5 مساءًالليلة في بيت ضيافة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "تذكرة مدينة القصر الأثرية50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)مواعيد الزيارةمن 8 صباحًا إلى 5 مساءًالليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من الخارجة على طريق الداخلة نحو 200 كم، وبعدها من موط إلى القصر نحو 35 كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Qasr (Dakhla Oasis)",
+        "location_label": "Dakhla Oasis, New Valley",
+        "short_intro": "Preserved medieval mud-brick Islamic oasis settlement built atop Roman foundations.",
+        "history_culture": "Preserved medieval mud-brick Islamic oasis settlement built atop Roman foundations. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "تذكرة مدينة القصر الأثرية50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)مواعيد الزيارةمن 8 صباحًا إلى 5 مساءًالليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "عمارة",
+      "واحة",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/qasr-dakhla-1.jpg",
+        "alt_ar": "قرية القصر — صورة موثّقة 1",
+        "alt_en": "Al-Qasr (Dakhla Oasis) — verified photograph 1",
+        "author": "Daniel Csörföly",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Al-Qasr,OttomanVillage_2007jan15_nearDakhlaOasisEgypt44_byDanielCsorfoly.JPG",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "صفحة وزارة السياحة والآثار عن مدينة القصر",
+        "source_url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D8%B5%D8%B1/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "قائمة أسعار تذاكر المواقع الأثرية والمتاحف — وزارة السياحة والآثار (آخر تحديث ديسمبر 2023)",
+        "source_url": "https://mota.gov.eg/media/kofhntx2/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-11-1-2024.pdf",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "وزارة السياحة والآثار: مدينة القصر",
+        "source_url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%82%D8%B5%D8%B1/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "kharga",
+    "governorate_slug": "new-valley",
+    "category_slug": "oases",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.4474,
+    "longitude": 30.546,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 7,
+    "display_order": 7,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الخارجة",
+        "location_label": "الوادي الجديد · واحة الخارجة",
+        "short_intro": "أكبر واحات الوادي الجديد: معبد هيبس، جبانة البجوات، وبساتين نخيل على مد البصر.",
+        "history_culture": "عاصمة الوادي الجديد وأكبر واحاته، وفيها معبد هيبس اللي اتبنى في العصر الفارسي، وجبانة البجوات بقبابها القبطية، ودير القصر ومتحف الوادي.\n\nحولها بساتين نخيل وأراضي زراعة، وفيها محمية الصحراء وأشهرها الصحراء البيضاء على طريق الفرافرة.",
+        "facilities": "فنادق وبيوت ضيافة في المدينة",
+        "best_season": "من نوفمبر إلى فبراير",
+        "price_display": "تذكرة معبد هيبس90 جنيه للمصري و180 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة جبانة البجوات60 جنيه للمصري و120 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "تذكرة معبد هيبس90 جنيه للمصري و180 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة جبانة البجوات60 جنيه للمصري و120 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من أسيوط على طريق الخارجة نحو 230 كم، أو من القاهرة على طريق الواحات في رحلة عربية طويلة (في حدود 6 إلى 7 ساعات).",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Kharga Oasis",
+        "location_label": "New Valley Governorate",
+        "short_intro": "Largest oasis of the New Valley featuring the Temple of Hibis, Bagawat necropolis, and vast palm groves.",
+        "history_culture": "Largest oasis of the New Valley featuring the Temple of Hibis, Bagawat necropolis, and vast palm groves. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "تذكرة معبد هيبس90 جنيه للمصري و180 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة جبانة البجوات60 جنيه للمصري و120 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "واحة",
+      "آثار",
+      "سفاري",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/kharga-1.jpg",
+        "alt_ar": "الخارجة — صورة موثّقة 1",
+        "alt_en": "Kharga Oasis — verified photograph 1",
+        "author": "Kamal Osama",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:El-kharga_Palms.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "قائمة أسعار تذاكر المواقع الأثرية والمتاحف — وزارة السياحة والآثار (آخر تحديث ديسمبر 2023)",
+        "source_url": "https://mota.gov.eg/media/kofhntx2/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-11-1-2024.pdf",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "وزارة السياحة والآثار: معبد هيبس",
+        "source_url": "https://mota.gov.eg/ar/%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D9%81/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D9%84%D9%84%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF/%D9%85%D8%B9%D8%A8%D8%AF-%D9%87%D9%8A%D8%A8%D8%B3/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "دليل واحة الخارجة",
+        "source_url": "https://cairo-calling.com/ar/blog/kharga-oasis-guide",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "farafra",
+    "governorate_slug": "new-valley",
+    "category_slug": "oases",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 27.0578,
+    "longitude": 27.9694,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": true,
+    "featured_order": 8,
+    "display_order": 8,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الفرافرة",
+        "location_label": "الوادي الجديد · واحة الفرافرة",
+        "short_intro": "أصغر واحات مصر وبوابة الصحراء البيضاء: تخييم بين تكوينات الطباشير.",
+        "history_culture": "واحة صغيرة على طريق الواحات، واسمها مرتبط بالصحراء البيضاء اللي على بعد نحو 45 كم، بتكويناتها الطباشيرية اللي شبه الفطر.\n\nأغلب الزيارات تخييم ليلة في الصحراء البيضاء، وفيها عين بئر سيتي للسباحة وعيون كبريتية دافية.",
+        "facilities": "مخيمات وبيوت ضيافة بسيطة",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الليلة في مخيم: السعر يتأكد من المنظم · رحلة وتخييم في الصحراء البيضاء: السعر يتفق عليه مع المنظم",
+        "price_details": [
+          {
+            "label": "الليلة في مخيم",
+            "value": "السعر يتأكد من المنظم"
+          },
+          {
+            "label": "رحلة وتخييم في الصحراء البيضاء",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "على طريق الواحات من الباويطي نحو 180 كم، أو من الداخلة على الطريق الصحراوي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Farafra Oasis",
+        "location_label": "Western Desert, New Valley",
+        "short_intro": "Egypt’s quietest Western Desert oasis and gateway to the chalk formations of the White Desert National Park.",
+        "history_culture": "Egypt’s quietest Western Desert oasis and gateway to the chalk formations of the White Desert National Park. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في مخيم",
+            "value": "السعر يتأكد من المنظم"
+          },
+          {
+            "label": "رحلة وتخييم في الصحراء البيضاء",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "صحراء",
+      "سفاري",
+      "تخييم",
+      "عيون",
+      "نجوم"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/farafra-1.jpg",
+        "alt_ar": "الفرافرة — صورة موثّقة 1",
+        "alt_en": "Farafra Oasis — verified photograph 1",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:White_Desert,_Al-Farafra-Al-Bahariya_road,_Egypt.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "EgyptTravel: الصحراء البيضاء والتخييم",
+        "source_url": "https://egypttravel.com/ar/white-desert/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "new-gourna",
+    "governorate_slug": "luxor",
+    "category_slug": "rural-villages",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.7145,
+    "longitude": 32.6134,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 9,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "القرنة الجديدة",
+        "location_label": "الأقصر · البر الغربي",
+        "short_intro": "قرية حسن فتحي الطينية: قباب وقبوث، ومثال عالمي في العمارة اللي بتبني بالطين.",
+        "history_culture": "المعماري حسن فتحي صممها سنة 1945 عشان ينقل أهل القرنة من فوق الجبل الأثري، وبنى البيوت بالطين والقباب والقبوث، والمسجد بتاعها أشهر مبنى فيها.\n\nالقرية على البر الغربي للأقصر، وقريبة من معابد ومدافن البر الغربي، وأغلب الزيارات بتبقى مشي في القرية مع بيت ضيافة.",
+        "facilities": "بيوت ضيافة في البر الغربي",
+        "best_season": "من أكتوبر إلى مارس",
+        "price_display": "زيارة القريةالزيارة مش بتذكرة، والاتفاق مع المرشد المحليالليلة في بيت ضيافة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "زيارة القريةالزيارة مش بتذكرة، والاتفاق مع المرشد المحليالليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من كورنيش الأقصر بالفلوكة أو بالمعدية للبر الغربي، وبعدها عربية قصيرة للقرنة الجديدة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "New Gourna Village",
+        "location_label": "West Bank, Luxor",
+        "short_intro": "Pioneering mud-brick village designed by architect Hassan Fathy with earthen domes and vaults.",
+        "history_culture": "Pioneering mud-brick village designed by architect Hassan Fathy with earthen domes and vaults. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة القريةالزيارة مش بتذكرة، والاتفاق مع المرشد المحليالليلة في بيت ضيافة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "عمارة",
+      "آثار",
+      "مشي",
+      "حرف يدوية"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/new-gourna-1.jpg",
+        "alt_ar": "القرنة الجديدة — صورة موثّقة 1",
+        "alt_en": "New Gourna Village — verified photograph 1",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gurna_Mosque_R01.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: القرنة الجديدة وحسن فتحي (نوفمبر 2023)",
+        "source_url": "https://www.youm7.com/story/2023/11/30/%D8%B0%D9%83%D8%B1%D9%89-%D8%B1%D8%AD%D9%8A%D9%84-%D8%AD%D8%B3%D9%86-%D9%81%D8%AA%D8%AD%D9%89-%D9%83%D9%84-%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%AF-%D9%85%D8%B9%D8%B1%D9%81%D8%AA%D9%87-%D8%B9%D9%86-%D9%82%D8%B1%D9%8A%D8%A9/6393917",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "بوابة الأهرام: كيف أنشأ حسن فتحي القرنة الجديدة",
+        "source_url": "https://gate.ahram.org.eg/News/2252844.aspx",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "rashid",
+    "governorate_slug": "beheira",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 31.4044,
+    "longitude": 30.4164,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 10,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "رشيد",
+        "location_label": "البحيرة · على فرع رشيد",
+        "short_intro": "مدينة البيوت العثمانية على النيل: أسقف مزخرفة، ومتحف مفتوح للعمارة الإسلامية.",
+        "history_culture": "مدينة على فرع رشيد، ازدهرت في العصر العثماني، وفيها عشرات البيوت الأثرية بأسقفها الخشبية المزخرفة زي منزل عثمان أغا الأمصيلي ومنزل القناديلي.\n\nفيها قلعة قايتباي اللي اتلقي عندها حجر رشيد سنة 1799، والمتحف الحربي، ومشي في الشوارع القديمة.",
+        "facilities": "فنادق صغيرة في المدينة",
+        "best_season": "من نوفمبر إلى أبريل",
+        "price_display": "تذكرة آثار مدينة رشيد50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة قلعة قايتباي15 جنيه للمصري و30 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "تذكرة آثار مدينة رشيد50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة قلعة قايتباي15 جنيه للمصري و30 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من الإسكندرية على الطريق الساحلي نحو 65 كم، وفي قطارات وميكروباصات من محطة مصر بالإسكندرية.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Rashid (Rosetta)",
+        "location_label": "Nile Delta Mouth, Beheira",
+        "short_intro": "Historic Nile-mouth town celebrated for Ottoman brick mansions, carved wooden mashrabiyas, and river heritage.",
+        "history_culture": "Historic Nile-mouth town celebrated for Ottoman brick mansions, carved wooden mashrabiyas, and river heritage. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "تذكرة آثار مدينة رشيد50 جنيه للمصري و100 للأجنبي (قائمة الوزارة، ديسمبر 2023)تذكرة قلعة قايتباي15 جنيه للمصري و30 للأجنبي (قائمة الوزارة، ديسمبر 2023)الليلة في فندق",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "عمارة",
+      "آثار",
+      "مشي",
+      "بحيرة"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/rashid-1.jpg",
+        "alt_ar": "رشيد — صورة موثّقة 1",
+        "alt_en": "Rashid (Rosetta) — verified photograph 1",
+        "author": "Hesham Farouk Ragab",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ROSETTA_SUNRISE.jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/rashid-2.jpg",
+        "alt_ar": "رشيد — صورة موثّقة 2",
+        "alt_en": "Rashid (Rosetta) — verified photograph 2",
+        "author": "لا روسا",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay,_Rosetta,_Egypt_06.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "اندبندنت عربية: منازل رشيد التاريخية",
+        "source_url": "https://www.independentarabia.com/node/648111/%D8%AA%D8%AD%D9%82%D9%8A%D9%82%D8%A7%D8%AA-%D9%88%D9%85%D8%B7%D9%88%D9%84%D8%A7%D8%AA/%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D8%B1%D8%B4%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%85%D8%AA%D8%AD%D9%81-%D9%85%D9%81%D8%AA%D9%88%D8%AD-%D9%84%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "قائمة أسعار تذاكر المواقع الأثرية والمتاحف — وزارة السياحة والآثار (آخر تحديث ديسمبر 2023)",
+        "source_url": "https://mota.gov.eg/media/kofhntx2/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-11-1-2024.pdf",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "محافظة البحيرة: منزل عثمان أغا الأمصيلي",
+        "source_url": "https://behira.gov.eg/Public/AttractionDetails.aspx?id=3",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "shakhlouba",
+    "governorate_slug": "kafr-el-sheikh",
+    "category_slug": "lakes",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 31.4147,
+    "longitude": 30.785,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 11,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الشخلوبة",
+        "location_label": "كفر الشيخ · جزيرة في بحيرة البرلس",
+        "short_intro": "قرية صيادين على جزيرة: مراكب خشب وصناعة سفن، وبحيرة البرلس حوالين البيت.",
+        "history_culture": "قرية على جزيرة في بحيرة البرلس، من أشهر قرى الصيد في الدلتا، وأهلها بيصنعوا المراكب الخشب من أكثر من 150 سنة.\n\nبيوصلها الزوار بالمراكب من بر البرلس، وبيتفرجوا على ورش المراكب وأكل سمك طازة، وفيها طيور مائية كتير في الشتاء.",
+        "facilities": "بيوت ضيافة بسيطة، والأشهر زيارة يوم واحد",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "مركب للذهاب والعودة: السعر يتفق عليه مع الصياد · أكل سمك في القرية: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "مركب للذهاب والعودة",
+            "value": "السعر يتفق عليه مع الصياد"
+          },
+          {
+            "label": "أكل سمك في القرية",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من كفر الشيخ أو بلطيم على طريق البرلس، وبعدها مركب من البر للجزيرة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Shakhlouba",
+        "location_label": "Lake Burullus, Kafr El-Sheikh",
+        "short_intro": "Island fishing village on Lake Burullus known for wooden boatbuilding and traditional delta hospitality.",
+        "history_culture": "Island fishing village on Lake Burullus known for wooden boatbuilding and traditional delta hospitality. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "مركب للذهاب والعودة",
+            "value": "السعر يتفق عليه مع الصياد"
+          },
+          {
+            "label": "أكل سمك في القرية",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "بحيرة",
+      "صيد",
+      "حرف يدوية",
+      "طعام بيتي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/shakhlouba-1.jpg",
+        "alt_ar": "الشخلوبة — صورة موثّقة 1",
+        "alt_en": "Al-Shakhlouba — verified photograph 1",
+        "author": "Sphotography13",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fishing_Shelter_and_Trees_on_Shakhlouba_Island_at_Sunset,_Lake_Burullus.jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/shakhlouba-2.jpg",
+        "alt_ar": "الشخلوبة — صورة موثّقة 2",
+        "alt_en": "Al-Shakhlouba — verified photograph 2",
+        "author": "Sphotography13",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shakhlouba_Island_Silhouette_at_Sunset,_Lake_Burullus.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: الشخلوبة وصناعة المراكب (يناير 2024)",
+        "source_url": "https://www.youm7.com/story/2024/1/7/%D8%A7%D9%84%D8%B4%D8%AE%D9%84%D9%88%D8%A8%D8%A9-%D9%82%D8%B1%D9%8A%D8%A9-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%8A%D8%AF-%D9%88%D8%AA%D8%B4%D8%AA%D9%87%D8%B1-%D8%A8%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%A8/6438717",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "tuna-el-gebel",
+    "governorate_slug": "minya",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 27.7375,
+    "longitude": 30.7031,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 12,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "تونة الجبل",
+        "location_label": "المنيا · غرب ملوي",
+        "short_intro": "جبانة هيرموبوليس: مقبرة بيتوزيريس وسراديب البوابير في الصحراء الغربية.",
+        "history_culture": "جبانة مدينة هيرموبوليس القديمة، وفيها مقبرة بيتوزيريس اللي بترجع للعصر البطلمي ومسقوفة بمناظر زراعة الحصاد، وسراديب البوابير اللي اتدفن فيها طيور إبيس المقدسة.\n\nعلى بعد خطوات من الجبانة فيه بئر عميق وطبقات أثرية، والمنطقة صحراوية مكشوفة فالأحسن زيارة الصبح.",
+        "facilities": "إقامة في المنيا أو ملوي، والزيارة يوم واحد",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "تذكرة الدخول: بتحددها وزارة السياحة في قائمتها الرسمية",
+        "price_details": [
+          {
+            "label": "تذكرة الدخول",
+            "value": "بتحددها وزارة السياحة في قائمتها الرسمية"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من ملوي نحو 7 كم غربًا بالعربية أو التوك توك، ومن المنيا نحو 45 كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Tuna El-Gebel",
+        "location_label": "Mallawi Desert Edge, Minya",
+        "short_intro": "Western desert necropolis of ancient Hermopolis featuring the Tomb of Petosiris and ibis catacombs.",
+        "history_culture": "Western desert necropolis of ancient Hermopolis featuring the Tomb of Petosiris and ibis catacombs. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "تذكرة الدخول",
+            "value": "بتحددها وزارة السياحة في قائمتها الرسمية"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "صحراء",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/tuna-el-gebel-1.jpg",
+        "alt_ar": "تونة الجبل — صورة موثّقة 1",
+        "alt_en": "Tuna El-Gebel — verified photograph 1",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TunaGebelPetTomb.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "قائمة أسعار تذاكر المواقع الأثرية والمتاحف — وزارة السياحة والآثار (آخر تحديث ديسمبر 2023)",
+        "source_url": "https://mota.gov.eg/media/kofhntx2/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-11-1-2024.pdf",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "اليوم السابع: تونة الجبل (نوفمبر 2024)",
+        "source_url": "https://www.youm7.com/story/2024/11/1/%D8%AD%D9%83%D8%A7%D9%8A%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84-%D9%84%D8%A7-%D8%AA%D9%86%D8%AA%D9%87%D9%89-%D9%82%D8%A8%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D8%AD%D9%8A%D9%86-%D9%88%D9%85%D8%B2%D8%A7%D8%B1-%D8%A3%D9%87%D9%84-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7/6752465",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "wadi-el-gemal",
+    "governorate_slug": "red-sea",
+    "category_slug": "nature-reserves",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 24.4833,
+    "longitude": 35.1,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 13,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "وادي الجمال",
+        "location_label": "البحر الأحمر · جنوب مرسى علم",
+        "short_intro": "محمية بين جبال البحر الأحمر والبحر: بدو العبابدة، غوص، ومسارات برية.",
+        "history_culture": "محمية طبيعية على ساحل البحر الأحمر، فيها جبال ووديان ومانجروف وشعاب، وأهلها من بدو العبابدة اللي بيشتغلوا بالرعي والصيد.\n\nفيها بيت العبابدة اللي بيعرض تراث القبيلة، ومخيمات بيئية بسيطة، ومسارات برية وسفاري بين الجبال.",
+        "facilities": "مخيمات بيئية في حماطة ووادي الجمال",
+        "best_season": "من أكتوبر إلى مايو",
+        "price_display": "الليلة في مخيم بيئي: السعر يتأكد من المكان · رحلة سفاري أو غوص: السعر يتفق عليه مع المنظم",
+        "price_details": [
+          {
+            "label": "الليلة في مخيم بيئي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري أو غوص",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من مرسى علم نحو 60 كم جنوبًا على طريق الشلاتين، والدخول للمحمية بتصريح من إدارة المحمية.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Wadi El-Gemal Reserve",
+        "location_label": "South of Marsa Alam, Red Sea",
+        "short_intro": "Coastal and desert national park inhabited by Ababda Bedouin communities, mangroves, and coral reefs.",
+        "history_culture": "Coastal and desert national park inhabited by Ababda Bedouin communities, mangroves, and coral reefs. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في مخيم بيئي",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "رحلة سفاري أو غوص",
+            "value": "السعر يتفق عليه مع المنظم"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "محمية",
+      "بدو",
+      "سفاري",
+      "غوص",
+      "جبال"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/wadi-el-gemal-1.jpg",
+        "alt_ar": "وادي الجمال — صورة موثّقة 1",
+        "alt_en": "Wadi El-Gemal Reserve — verified photograph 1",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WadiElGimal1.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "الأهرام اليومي: محمية وادي الجمال والعبابدة",
+        "source_url": "https://gate.ahram.org.eg/daily/news/203840/1171/818730/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D9%85%D9%8A%D8%A9-%C2%AB%D9%88%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%84%C2%BB--%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9-%D8%AE%D9%84%D8%A7%D8%A8%D8%A9-%D9%8A%D8%AD%D8%B1%D8%B3%D9%87%D8%A7-%C2%AB%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%A8%D8%AF%D8%A9%C2%BB.aspx",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "المصري اليوم: بيت العبابدة",
+        "source_url": "https://www.almasryalyoum.com/news/details/4144555",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "habiba",
+    "governorate_slug": "south-sinai",
+    "category_slug": "agricultural-farms",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.033,
+    "longitude": 34.666,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 14,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/habiba.organic.farm",
+    "instagram_url": "https://www.instagram.com/habibaorganicfarm",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة ومخيم حبيبة",
+        "location_label": "جنوب سيناء · نويبع، على خليج العقبة",
+        "short_intro": "مزرعة أورجانيك على البحر، أسسها ماجد السعيد، وبقت مخيم سياحة زراعية بيستقبل نزلاء.",
+        "history_culture": "الأرض كانت صحرا وبقت مزرعة أورجانيك، وشغالين معاها بدو من المنطقة، وفيها مركز بيدرّب بدو وطلبة زراعة.\n\nالنزلاء بيقطفوا الخضار والفاكهة بإيديهم، وفي مطبخ ريفي وخيمة، والبحر والجبل في نفس الكادر.",
+        "facilities": "خيام وغرف داخل المخيم",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الليلة في المخيم: السعر يتأكد من المكان · زيارة نهار: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الليلة في المخيم",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "زيارة نهار",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من القاهرة بالطريق الساحلي عبر نفق أحمد حمدي، يوم طويل بالعربية، والمزرعة جنب نويبع على خليج العقبة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Habiba Organic Farm & Lodge",
+        "location_label": "Nuweiba, South Sinai",
+        "short_intro": "Coastal organic farm and eco-lodge established by Maged El-Said offering agritourism and desert-sea stays.",
+        "history_culture": "Coastal organic farm and eco-lodge established by Maged El-Said offering agritourism and desert-sea stays. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الليلة في المخيم",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "زيارة نهار",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "زراعة عضوية",
+      "قطف",
+      "بحر",
+      "بدو"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "المصري اليوم: مزرعة حبيبة في نويبع",
+        "source_url": "https://www.almasryalyoum.com/news/details/1401163",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "صدى البلد: مخيم حبيبة",
+        "source_url": "https://www.elbalad.news/5421188",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "EcoNueva: مزرعة حبيبة العضوية",
+        "source_url": "https://www.econueva.org/habiba-organic-farm/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "zohour-firan",
+    "governorate_slug": "south-sinai",
+    "category_slug": "agricultural-farms",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.7128,
+    "longitude": 33.6211,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 15,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة ومنتجع الزهور",
+        "location_label": "جنوب سيناء · وادي فيران، التابع لأبو رديس",
+        "short_intro": "مزرعة بدوية في وادي فيران: نخيل وعسل وحرف، اتبنت للسياحة البيئية.",
+        "history_culture": "المزرعة ٥ أفدنة فيها نحو ٤ آلاف نخلة ومنحل عسل سدر جبلي وأعشاب طبية، وستات الوادي بيعملوا مشغولات بدوية.\n\nوادي فيران أعلى قرى المحافظة سكانًا، وأغلب أهلها زراعة خضار وفاكهة وموالح.",
+        "facilities": "غرف داخل المنتجع",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "زيارة المزرعة: السعر يتأكد من المكان · الإقامة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "زيارة المزرعة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من أبو رديس أو من سانت كاترين ٤٠ لـ٦٠ كم جوه الوادي بين الجبال.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Zohour Farm (Wadi Feiran)",
+        "location_label": "Wadi Feiran, South Sinai",
+        "short_intro": "Bedouin mountain farm cultivating palms and honey in Sinai’s largest oasis valley.",
+        "history_culture": "Bedouin mountain farm cultivating palms and honey in Sinai’s largest oasis valley. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة المزرعة",
+            "value": "السعر يتأكد من المكان"
+          },
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "نخيل",
+      "عسل",
+      "حرف بدوية",
+      "جبال"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "الأهرام: السياحة الزراعية في وادي فيران",
+        "source_url": "https://gate.ahram.org.eg/daily/NewsPrint/570227.aspx",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "البوابة نيوز: وادي فيران",
+        "source_url": "https://www.albawabhnews.com/4893644",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "karima",
+    "governorate_slug": "south-sinai",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.51,
+    "longitude": 34.49,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 16,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة كاريمة",
+        "location_label": "جنوب سيناء · نويبع",
+        "short_intro": "مزرعة تجديدية بدأت من الصفر في الصحرا، وفيها إقامة في هرم صغير وبرامج تطوع.",
+        "history_culture": "عليسة وأحمد سابوا حياة المدينة وبدأوا مزرعة تجديدية في الصحرا، وبقوا بيستقبلوا نزلاء ومتطوعين.\n\nالمزرعة جزء من شبكة EcoNueva اللي بتجمع مزارع نويبع، وفيه مسار «farm hopping» بين تلات مزارع.",
+        "facilities": "هرم صغير وخيام",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الإقامة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "جنب نويبع على خليج العقبة، ومن القاهرة بالطريق الساحلي عبر نفق أحمد حمدي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Karima Regenerative Farm",
+        "location_label": "Dahab Desert, South Sinai",
+        "short_intro": "Desert regenerative permaculture farm welcoming ecological volunteers and desert agriculture visitors.",
+        "history_culture": "Desert regenerative permaculture farm welcoming ecological volunteers and desert agriculture visitors. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "زراعة تجديدية",
+      "إقامة",
+      "تطوع",
+      "صحراء"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "EcoNueva: Karima’s Farm Camp",
+        "source_url": "https://www.econueva.org/karimas-farm-camp/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "Workaway: المزرعة",
+        "source_url": "https://www.workaway.info/en/host/171386518257",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "sekem",
+    "governorate_slug": "sharqia",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 30.409,
+    "longitude": 31.635,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 17,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/sekemgroup",
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة سيكم",
+        "location_label": "الشرقية · بلبيس، نحو ٦٠ كم شمال شرق القاهرة",
+        "short_intro": "أول مشروع زراعة حيوية في مصر (١٩٧٧)، وفيه مدرسة ومركز تدريب وجولات شهرية.",
+        "history_culture": "سيكم بدأت ١٩٧٧ على أرض صحرا، وبقت مزرعة حيوية حواليها مدرسة ومركز تدريب مهني ومشروعات.\n\nبتنظم جولات شهرية في المزرعة الأم، والزيارة بحجز مسبق من صفحة الزيارة على موقعهم.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الجولة: بحجز مسبق، والسعر يتأكد من سيكم",
+        "price_details": [
+          {
+            "label": "الجولة",
+            "value": "بحجز مسبق، والسعر يتأكد من سيكم"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٦٠ كم شمال شرق القاهرة على طريق بلبيس.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "SEKEM Biodynamic Farm",
+        "location_label": "Belbeis, Sharqia Governorate",
+        "short_intro": "Egypt’s pioneering biodynamic agriculture community founded in 1977 with schools and scheduled guided visits.",
+        "history_culture": "Egypt’s pioneering biodynamic agriculture community founded in 1977 with schools and scheduled guided visits. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الجولة",
+            "value": "بحجز مسبق، والسعر يتأكد من سيكم"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "زراعة حيوية",
+      "جولة",
+      "تعليم",
+      "مشروع مجتمعي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "SEKEM: زيارة المزرعة",
+        "source_url": "https://sekem.com/en/contact/visit-sekem/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "iSiS Organic: زيارة المزرعة",
+        "source_url": "https://isisorganic.com/isis-farm/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "qaramous",
+    "governorate_slug": "sharqia",
+    "category_slug": "handicrafts",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 30.692,
+    "longitude": 31.638,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 18,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "القراموص",
+        "location_label": "الشرقية · أبو كبير، ٦ كم شمالها",
+        "short_intro": "قرية البردي: مزارع بتزرع البردي وورش بتعمل الورق.",
+        "history_culture": "أهالي القرية بيزرعوا آلاف الأفدنة بردي، وبيفرموه وبيعملوا الورق في ورش، والورق بينشف في الشمس.\n\nفيه خطة تطوير للقرية من ٢٠٢٤ لـ٢٠٢٦ عشان تدخل خريطة السياحة، لكن المطاعم والفندق الريفي لسه مش جاهزين.",
+        "facilities": "مفيش استقبال منظم",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة الورش: السعر يتأكد من الورش",
+        "price_details": [
+          {
+            "label": "زيارة الورش",
+            "value": "السعر يتأكد من الورش"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "٧٩ كم من القاهرة على طريق أسفلتي لحد القرية.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Qaramous (Papyrus Village)",
+        "location_label": "Abu Kabir, Sharqia Governorate",
+        "short_intro": "Delta agricultural village preserving ancient Egyptian papyrus cultivation and handmade sheet workshops.",
+        "history_culture": "Delta agricultural village preserving ancient Egyptian papyrus cultivation and handmade sheet workshops. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة الورش",
+            "value": "السعر يتأكد من الورش"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "بردي",
+      "حرف يدوية",
+      "زراعة",
+      "ورش"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: تطوير قرية صناعة البردي",
+        "source_url": "https://www.youm7.com/story/2024/6/18/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%82%D8%B1%D9%8A%D8%A9-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D9%8A-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D9%84%D9%88%D8%B6%D8%B9%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9/6574727",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "Geoview: عزبة القراموص",
+        "source_url": "https://eg.geoview.info/izbat_al_qaramus,360601",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "shagie",
+    "governorate_slug": "ismailia",
+    "category_slug": "agricultural-farms",
+    "environment_type": "relaxation",
+    "cost_tier": "high",
+    "price_verified": true,
+    "latitude": 30.483,
+    "longitude": 32.333,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 19,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": "https://www.instagram.com/shagiefarms.egypt",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزارع شجيع",
+        "location_label": "الإسماعيلية · كيلو ١٥ طريق الإسماعيلية–فايد",
+        "short_intro": "من ١٩٨٥، وأول مزرعة في مصر تطلق سياحة زراعية: قطف وحلب وعيش فلاحي وبحيرة.",
+        "history_culture": "المزرعة قايمة على طريق الإسماعيلية–فايد الصحراوي من ١٩٨٥، وفيها قطف فراولة ومانجو، وحلب أبقار، وعيش فلاحي على الطابونة.\n\nفيها بحيرة طبيعية للصيد، وملعب كرة طائرة، وركوب خيل بتكلفة إضافية، وباقات داى يوز وفيلات مبيت.",
+        "facilities": "فيلات داخل المزرعة",
+        "best_season": "من نوفمبر إلى مايو",
+        "price_display": "باقة الفطار: ١٠٠٠ ج.م للفرد · باقة الغداء: ١٦٠٠ ج.م للفرد · باقة الداي يوز: ٢٢٠٠ ج.م للفرد · داي يوز بفيلا: ٣٥٠٠ ج.م للفرد",
+        "price_details": [
+          {
+            "label": "باقة الفطار",
+            "value": "١٠٠٠ ج.م للفرد"
+          },
+          {
+            "label": "باقة الغداء",
+            "value": "١٦٠٠ ج.م للفرد"
+          },
+          {
+            "label": "باقة الداي يوز",
+            "value": "٢٢٠٠ ج.م للفرد"
+          },
+          {
+            "label": "داي يوز بفيلا",
+            "value": "٣٥٠٠ ج.م للفرد"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "كيلو ١٥ طريق الإسماعيلية–فايد الصحراوي، نحو ساعة من القاهرة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Shagie Farms",
+        "location_label": "Km 15 Ismailia–Fayed Road, Ismailia",
+        "short_intro": "Family orchard operating since 1985 offering fruit picking, milking, rural bread baking, and lakeside day visits.",
+        "history_culture": "Family orchard operating since 1985 offering fruit picking, milking, rural bread baking, and lakeside day visits. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Day-use package: 2,200 EGP per person (source verified)",
+        "price_details": [
+          {
+            "label": "باقة الفطار",
+            "value": "١٠٠٠ ج.م للفرد"
+          },
+          {
+            "label": "باقة الغداء",
+            "value": "١٦٠٠ ج.م للفرد"
+          },
+          {
+            "label": "باقة الداي يوز",
+            "value": "٢٢٠٠ ج.م للفرد"
+          },
+          {
+            "label": "داي يوز بفيلا",
+            "value": "٣٥٠٠ ج.م للفرد"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "قطف",
+      "حلب",
+      "طعام بيتي",
+      "بحيرة",
+      "عائلة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "مزارع شجيع: التجارب والأنشطة والأسعار",
+        "source_url": "https://shagie.farm/services/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "مزارع شجيع: عن المزرعة",
+        "source_url": "https://shagie.farm/about/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "This is Cairo: قطف الفراولة في شجيع",
+        "source_url": "https://www.thisiscairo.com/ar/19450/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "hazel",
+    "governorate_slug": "giza",
+    "category_slug": "agricultural-farms",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 30.258,
+    "longitude": 30.545,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 20,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/hazelfarm01",
+    "instagram_url": "https://www.instagram.com/hazelfarm_",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "هيزل فارم",
+        "location_label": "الجيزة · كيلو ٨٠ طريق القاهرة–إسكندرية الصحراوي",
+        "short_intro": "مزرعة «agritainment»: أنشطة زراعية بإيد الأطفال، وعشاء من المزرعة للمائدة.",
+        "history_culture": "إيمان مصطفى أسستها ٢٠٢١، والفكرة إن الزراعة تبقى لعب وأنشطة للأطفال مش بس مشاهدة.\n\nفيها مهرجانات موسمية (زي مهرجان الخريف) وعشاء من محصول المزرعة، والدخول بحجز مسبق.",
+        "facilities": "مسبق بإجباري",
+        "best_season": "من أكتوبر إلى أبريل",
+        "price_display": "الدخول: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "كيلو ٨٠ طريق القاهرة–إسكندرية الصحراوي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Hazel Farm",
+        "location_label": "Km 80 Cairo–Alexandria Desert Rd, Giza",
+        "short_intro": "Family-oriented agritainment farm with children’s agricultural workshops and farm-to-table dining.",
+        "history_culture": "Family-oriented agritainment farm with children’s agricultural workshops and farm-to-table dining. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "أطفال",
+      "أنشطة",
+      "طعام",
+      "حجز مسبق"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "Hazel Farm: الموقع الرسمي",
+        "source_url": "http://www.hazelfarmeg.com/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "CairoScene: هيزل فارم",
+        "source_url": "https://cairoscene.com/LifeStyle/Agritainment-Takes-Root-in-Cairo-s-Hazel-Farm",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "Kidzapp: مهرجان الخريف في هيزل",
+        "source_url": "https://kidzapp.com/eg/kids-activities/cairo/animal-fun/hazel-farm-fall-festival-123218",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "lamar",
+    "governorate_slug": "beheira",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "free",
+    "price_verified": true,
+    "latitude": 30.671,
+    "longitude": 30.068,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 21,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/LamarEgypt",
+    "instagram_url": "https://www.instagram.com/lamarfarm",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة لامار",
+        "location_label": "البحيرة · النوبارية",
+        "short_intro": "مزرعة ألبان فيها ٥٠٠ بقرة هولشتاين، وبتستقبل زيارات بحجز.",
+        "history_culture": "المزرعة بدأت ١٩٩٨ باستيراد ٥٠٠ بقرة هولشتاين، وبتنتج ألبان ومنتجات بتوصل للسوق.\n\nصفحة الزيارات على موقعهم بتقول إن المزرعة بترحب بالزوار من كل الأعمار مجانًا، بشرط حجز مسبق.",
+        "facilities": "من الموقع أو صفحتهم",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة المزرعة: مجانية بحجز مسبق",
+        "price_details": [
+          {
+            "label": "زيارة المزرعة",
+            "value": "مجانية بحجز مسبق"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "منطقة النوبارية، طريق القاهرة–إسكندرية الصحراوي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Lamar Dairy Farm",
+        "location_label": "Nubaria, Beheira Governorate",
+        "short_intro": "Large-scale dairy farm established in 1998 welcoming pre-booked educational visits for free.",
+        "history_culture": "Large-scale dairy farm established in 1998 welcoming pre-booked educational visits for free. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Free entry (pre-booking may apply where noted)",
+        "price_details": [
+          {
+            "label": "زيارة المزرعة",
+            "value": "مجانية بحجز مسبق"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "ألبان",
+      "زيارة",
+      "إنتاج",
+      "حلب"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "Lamar Egypt: زيارات المزرعة",
+        "source_url": "https://www.lamaregypt.com/en/farm-visit/policy",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "Lamar Egypt: عن المزرعة",
+        "source_url": "https://lamaregypt.com/en/lamar-world/our-farm",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "kom-dikka",
+    "governorate_slug": "fayoum",
+    "category_slug": "rural-accommodation",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.4015,
+    "longitude": 30.496,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 22,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/komeldikkaagrilodge",
+    "instagram_url": "https://www.instagram.com/komeldikkaagrilodge",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "كوم الدكة أجري لودج",
+        "location_label": "الفيوم · تونس، على ٤٥ فدان زيتون",
+        "short_intro": "مزرعة زيتون اتحولت لودج زراحي، وبحيرة قارون على بعد دقائق.",
+        "history_culture": "المكان مزرعة زيتون عمرها عشرات السنين، واتحولت للودج زراحي بيقيم فيه الزوار وسط الأشجار.\n\nقريب من تونس وبحيرة قارون، وممكن تمشي من اللودج لمكان مراكب الفلوكة في نحو ٥ دقايق.",
+        "facilities": "غرف في اللودج",
+        "best_season": "من أكتوبر إلى مارس",
+        "price_display": "الإقامة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من الفيوم نحو ٢٠ كم، ومن القاهرة نحو ١٠٠ كم على طريق الفيوم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Kom El-Dikka Agri Lodge",
+        "location_label": "Tunis Village, Fayoum",
+        "short_intro": "45-feddan olive farm converted into a rural eco-lodge minutes from Lake Qarun.",
+        "history_culture": "45-feddan olive farm converted into a rural eco-lodge minutes from Lake Qarun. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "زيتون",
+      "إقامة",
+      "بحيرة",
+      "هدوء"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "Kom El Dikka Agri Lodge: الموقع الرسمي",
+        "source_url": "https://komeldikka.com/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "EgyptToday: مزرعة الزيتون واللودج في تونس",
+        "source_url": "https://www.egypttoday.com/Article/15/61011/Fantastic-al-Fayoum",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "basseqat",
+    "governorate_slug": "new-valley",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.49,
+    "longitude": 30.56,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 23,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/basseqat",
+    "instagram_url": "https://www.instagram.com/basseqat",
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزارع باسقات",
+        "location_label": "الوادي الجديد · مزارع نخيل مجدول",
+        "short_intro": "مزارع نخيل مجدول في الوادي الجديد، بترحب بزيارات منظمة.",
+        "history_culture": "باسقات مشروع زراعي بيشتغل على نخيل المجدول في الوادي الجديد، وفيه مزارع مفتوحة للزيارات المنظمة.\n\nصفحة المزارع والزيارات على موقعهم بتشرح إيه اللي بيتشاف في الزيارة، والحجز بيتم من الموقع.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الزيارة: بحجز، والسعر يتأكد من الشركة",
+        "price_details": [
+          {
+            "label": "الزيارة",
+            "value": "بحجز، والسعر يتأكد من الشركة"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من الخارجة أو الداخلة حسب المزرعة، والوصول بيتحدد مع فريق باسقات.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Basseqat Medjool Date Farms",
+        "location_label": "New Valley Governorate",
+        "short_intro": "Desert Medjool date palm plantations welcoming organized agricultural study visits.",
+        "history_culture": "Desert Medjool date palm plantations welcoming organized agricultural study visits. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الزيارة",
+            "value": "بحجز، والسعر يتأكد من الشركة"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "نخيل",
+      "تمور",
+      "زيارة منظمة",
+      "استثمار زراعي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "باسقات: مزارعنا والزيارات",
+        "source_url": "https://www.basseqat.com/farms",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "beit-el-waha",
+    "governorate_slug": "new-valley",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.515,
+    "longitude": 29.345,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 24,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "بيت الواحة",
+        "location_label": "الوادي الجديد · تنيدة، مركز بلاط",
+        "short_intro": "متحف بيئي في كهف جنب بيت مزارع لسه بيزرع، وفيه منحوتات من جريد النخل.",
+        "history_culture": "عادل العمدة مزارع لسه بيزرع، وبنى متحف بيئي في كهف جنب بيته، وأهل تنيدة بيدّوه جريد النخل.\n\nالمتحف فيه منحوتات وجداريات من جذوع وجريد النخل وأدوات الحرف القديمة، وبقى على خريطة زوار الواحات.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الزيارة: السعر يتأكد من صاحب المكان",
+        "price_details": [
+          {
+            "label": "الزيارة",
+            "value": "السعر يتأكد من صاحب المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "القاهرة ← موط بالطريق الصحراوي (يوم بالعربية)، وبعدها مركز بلاط.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Beit El-Waha Eco-Museum",
+        "location_label": "Tineida, Balat, New Valley",
+        "short_intro": "Living rural eco-museum carved alongside a working farmer’s home featuring palm-frond sculptures.",
+        "history_culture": "Living rural eco-museum carved alongside a working farmer’s home featuring palm-frond sculptures. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الزيارة",
+            "value": "السعر يتأكد من صاحب المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "متحف",
+      "جريد نخيل",
+      "زراعة",
+      "فن"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "الجزيرة: عادل العمدة ومتحف تنيدة",
+        "source_url": "https://www.aljazeera.net/lifestyle/2024/5/29/%d8%b9%d8%a7%d8%af%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d8%af%d8%a9-%d9%81%d9%86%d8%a7%d9%86-%d9%85%d8%b5%d8%b1%d9%8a-%d9%8a%d9%88%d8%ab%d9%82-%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d9%88%d8%a7%d8%ad%d8%a9",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "moshia",
+    "governorate_slug": "new-valley",
+    "category_slug": "rural-food",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.498,
+    "longitude": 28.995,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 25,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزرعة الأسماك السياحية",
+        "location_label": "الوادي الجديد · الموشية، الداخلة",
+        "short_intro": "مزرعة أسماك ومطعم في قرية الموشية، جزء من مشروعات الاستزراع السمكي بالداخلة.",
+        "history_culture": "المزرعة بتنتج بلطي طازة، وفيها مطعم وكافتيريا بيستقبلوا زوار الواحات.\n\nالمشروع جزء من منظومة الاستزراع السمكي بقرى الداخلة، وبيرووا بمياهها مشروعات زراعية تانية.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الأكل: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الأكل",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من موط مركز الداخلة لقرية الموشية، على الطريق الأسفلتي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Moshia Aquaculture Farm",
+        "location_label": "Al-Moshia, Dakhla, New Valley",
+        "short_intro": "Desert aquaculture fish farm and rural restaurant in Dakhla Oasis.",
+        "history_culture": "Desert aquaculture fish farm and rural restaurant in Dakhla Oasis. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الأكل",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "أسماك",
+      "مطعم",
+      "زراعة مائية",
+      "عائلة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "دليل المزرعة على FoodBevg",
+        "source_url": "https://www.foodbevg.com/EG/Mut/109830687200168/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-Tourist-Fish-Farm",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "اليوم السابع: الاستزراع السمكي في قرى الداخلة",
+        "source_url": "https://www.youm7.com/story/2025/12/10/%D8%A3%D8%AD%D9%84%D9%89-%D8%B3%D9%85%D9%83%D8%A9-%D8%A8%D9%84%D8%B7%D9%89-%D8%B7%D8%A7%D8%B2%D8%A9-%D9%88%D8%A3%D9%88%D8%B1%D8%AC%D8%A7%D9%86%D9%8A%D9%83-%D9%88%D8%B2%D9%86%D9%87%D8%A7-%D9%83%D9%8A%D9%84%D9%88-%D9%88%D8%A8%D9%86%D8%B5-%D8%A7%D9%84%D8%AA%D9%85%D9%86-%D9%86%D8%AC%D8%A7%D8%AD/7228180",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "west-minya",
+    "governorate_slug": "minya",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.11,
+    "longitude": 30.51,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 26,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزارع غرب المنيا",
+        "location_label": "المنيا · الظهير الصحراوي الغربي",
+        "short_intro": "٣٠ ألف فدان عنب ومانجو وخضار في الظهير الصحراوي، بأبراج حمام وحظائر.",
+        "history_culture": "٤٥ مستثمر وشباب زراعيين حوّلوا أرض صحرا لغرب المنيا لأرض عنب بناتي ومانجو وخضار.\n\nفيها أبراج حمام وحظائر أغنام وأبقار، ومفيش استقبال منظم للزوار، فاتفق مع مزرعة بعينها قبل التحرك.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: باتفاق مع المزرعة",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "باتفاق مع المزرعة"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من المنيا للغرب على طرق الاستصلاح الجديدة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "West Minya Desert Farms",
+        "location_label": "Western Desert Fringe, Minya",
+        "short_intro": "Expansive desert reclamation orchards cultivating grapes and mangoes alongside traditional dovecotes.",
+        "history_culture": "Expansive desert reclamation orchards cultivating grapes and mangoes alongside traditional dovecotes. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "باتفاق مع المزرعة"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "عنب",
+      "حمام",
+      "زراعة",
+      "صحرا مستصلحة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: مزارع غرب المنيا",
+        "source_url": "https://www.youm7.com/story/2022/7/23/%D8%B9%D8%A7%D9%8A%D8%B2%D9%8A%D9%86%D9%87%D8%A7-%D8%AA%D8%A8%D9%82%D9%89-%D8%AE%D8%B6%D8%B1%D8%A7-%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7-%D8%A3%D8%B5%D8%A8%D8%AD%D8%AA-%D8%AC%D9%86%D8%A9-%D8%A8%D8%B3%D9%88%D8%A7%D8%B9%D8%AF-%D8%A3%D8%A8%D9%86%D8%A7%D8%A6%D9%87%D8%A7-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8/5844538",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "shandawil",
+    "governorate_slug": "sohag",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 26.645,
+    "longitude": 31.655,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 27,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "مزارع جزيرة شندويل",
+        "location_label": "سوهاج · جزيرة على النيل، أقصى شمال المركز",
+        "short_intro": "١٠٠٠ فدان زراعة على جزيرة بيحدها النيل، وكانت مقصد لأعياد الربيع.",
+        "history_culture": "الجزيرة بيحدها النيل من الشمال والشرق، وكلها مزارع على مساحة ألف فدان.\n\nكانت زمان مقصد لأعياد الربيع، ودلوقتي مفيش خدمات ولا استقبال منظم، فمحتاجة اتفاق مع الأهالي.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: باتفاق مع الأهالي",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "باتفاق مع الأهالي"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من سوهاج، بعد قرية القرامطة بنحو ٢ كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Shandawil Island Farms",
+        "location_label": "Northern Sohag Nile Island",
+        "short_intro": "1,000-feddan Nile island farmland framed by river channels in Upper Egypt.",
+        "history_culture": "1,000-feddan Nile island farmland framed by river channels in Upper Egypt. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "باتفاق مع الأهالي"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "نيل",
+      "زراعة",
+      "غروب",
+      "جزيرة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "صدى البلد: مزارع جزيرة شندويل",
+        "source_url": "https://www.elbalad.news/4595659",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "taziry",
+    "governorate_slug": "matrouh",
+    "category_slug": "rural-accommodation",
+    "environment_type": "relaxation",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.236,
+    "longitude": 25.398,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 28,
+    "official_website": null,
+    "facebook_url": "https://www.facebook.com/tazirysiwa",
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "قرية تازيري البيئية",
+        "location_label": "مطروح · سيوة، منطقة المراقي",
+        "short_intro": "قرية بيئية مبنية بالكرشيف والطين، وفيها مزرعة عضوية ومطعم وقائمة أسعار منشورة.",
+        "history_culture": "تازيري مبنية بنفس طين وملح سيوة، وفيها مزرعة بتنتج أكل المطعم، وورش وحرف سيوية.\n\nبتنظم برامج إقامة وأنشطة (زي برنامج ٤ ليالي و٥ أيام) وقائمة أسعارها للمصريين منشورة على الموقع.",
+        "facilities": "غرف بيئية",
+        "best_season": "من أكتوبر إلى مارس",
+        "price_display": "الإقامة: قائمة أسعار منشورة على الموقع",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "قائمة أسعار منشورة على الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "داخل واحة سيوة، من مرسى مطروح على طريق سيوة نحو ٣٠٠ كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Taziry Ecolodge Siwa",
+        "location_label": "Al-Maraqi, Siwa Oasis, Matrouh",
+        "short_intro": "Mud-and-salt kershef ecolodge with an organic garden and published seasonal rates.",
+        "history_culture": "Mud-and-salt kershef ecolodge with an organic garden and published seasonal rates. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "قائمة أسعار منشورة على الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "كرشيف",
+      "مزرعة عضوية",
+      "إقامة",
+      "سيوة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "Taziry: الموقع الرسمي",
+        "source_url": "https://taziry.com/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "Taziry: الأسعار والحجز",
+        "source_url": "https://taziry.com/book-now/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "eco-nubia",
+    "governorate_slug": "aswan",
+    "category_slug": "rural-accommodation",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 24.022,
+    "longitude": 32.885,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 29,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "إيكو نوبيا",
+        "location_label": "أسوان · جزيرة بيجة، بين السد العالي وخزان أسوان",
+        "short_intro": "بيوت نوبية مرمّمة على جزيرة مهجورة، اتحولت لنزل بيئي بمشروع مجتمعي.",
+        "history_culture": "المشروع رجّع بيوت الجزيرة المهجورة بحجر وطين، وأثاث من سعف النخيل، واشتغل مع أهل الجزيرة.\n\nبنك التنمية الأفريقي بيعرضه كنموذج لإحياء التراث مع الحفاظ على البيئة، والنزل بيستقبل نزلاء.",
+        "facilities": "بيوت نوبية مرمّمة",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الإقامة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "بالمركب من أسوان لجزيرة بيجة جنب معبد فيلة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Eco Nubia (Bigeh Island)",
+        "location_label": "Bigeh Island, Aswan",
+        "short_intro": "Restored Nubian mud-brick homes transformed into a community-run ecolodge overlooking Philae.",
+        "history_culture": "Restored Nubian mud-brick homes transformed into a community-run ecolodge overlooking Philae. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "نوبة",
+      "بيوت طين",
+      "نزل",
+      "مشروع مجتمعي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "بنك التنمية الأفريقي: مشروع إيكو نوبيا",
+        "source_url": "https://www.afdb.org/ar/success-stories/mshrw-ykw-nwby-nmwdhj-lhy-ltrth-lmsry-m-lhfz-l-lbyy-60211",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "العين الإخبارية: إيكو نوبيا",
+        "source_url": "https://al-ain.com/article/egypt-eco-nubia-support-tourism",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "abu-ghosoun",
+    "governorate_slug": "red-sea",
+    "category_slug": "rural-villages",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 24.455,
+    "longitude": 35.203,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 30,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "أبو غصون",
+        "location_label": "البحر الأحمر · جوه محمية وادي الجمال، جنوب مرسى علم",
+        "short_intro": "قرية بدوية جوه محمية وادي الجمال، اختارتها الأمم المتحدة للسياحة ضمن أفضل ٥٠ قرية ريفية في العالم ٢٠٢٤.",
+        "history_culture": "أبو غصون أكبر قرية جوه محمية وادي الجمال، وقامت حوالين شركة تعدين قديمة، وأهلها عبابدة.\n\nفيها نباتات طبية وحيوانات برية وشواطئ غوص، والأمم المتحدة للسياحة ضمّتها لقائمة أفضل ٥٠ قرية ريفية في العالم ٢٠٢٤.",
+        "facilities": "نزل بيئية في القرية",
+        "best_season": "من نوفمبر إلى مارس",
+        "price_display": "الإقامة: السعر يتأكد من النزل",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من النزل"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من مرسى علم نحو ٨٠ كم جنوبًا على الطريق الساحلي، والقرية جوه المحمية.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Abu Ghosoun",
+        "location_label": "Wadi El-Gemal, Red Sea",
+        "short_intro": "Bedouin coastal village inside Wadi El-Gemal Reserve named among UN Tourism Best Tourism Villages 2024.",
+        "history_culture": "Bedouin coastal village inside Wadi El-Gemal Reserve named among UN Tourism Best Tourism Villages 2024. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من النزل"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "محمية",
+      "بدو",
+      "بحر",
+      "غوص",
+      "تراث"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "الأمم المتحدة للسياحة: أفضل القرى ٢٠٢٤ (المصري اليوم)",
+        "source_url": "https://www.almasryalyoum.com/news/details/3308564",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "اليوم السابع: أبو غصون",
+        "source_url": "https://www.youm7.com/story/2026/3/30/%D8%A3%D8%A8%D9%88-%D8%BA%D8%B5%D9%88%D9%86-%D9%82%D8%B1%D9%8A%D8%A9-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%88%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D8%B1%D9%8A%D8%AF%D8%A9-%D9%81%D9%89-%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1/7358373",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "موقع قرية أبو غصون",
+        "source_url": "https://www.abughosoun.org/ar/%d9%82%d8%b1%d9%8a%d8%a9-%d8%a3%d8%a8%d9%88-%d8%ba%d8%b5%d9%88%d9%86/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "umm-el-huwitat",
+    "governorate_slug": "red-sea",
+    "category_slug": "desert-destinations",
+    "environment_type": "adventure",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 26.612,
+    "longitude": 33.76,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 31,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "أم الحويطات",
+        "location_label": "البحر الأحمر · ٢٧ كم من سفاجا",
+        "short_intro": "قرية مناجم فوسفات مهجورة: ١٦ ألف ساكن زمان، وفضلت فاضية بعد سيول ١٩٩٦.",
+        "history_culture": "القرية كانت لسكان مناجم الفوسفات، وعاش فيها نحو ١٦ ألف نفس، وبعد ما الشركة قفلت وسيول ١٩٩٦ فضلت فاضية تمامًا سنة ١٩٩٨.\n\nأهلها اتنقلوا لقرية جديدة بنفس الاسم، والقرية القديمة فيها بيوت ومسجد وفيلا المهندس وبقايا الأنفاق، وواحد من أبناء القرية عمل محطة سفاري بتنظم رحلات ليها.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "رحلة سفاري: سعر المنظم",
+        "price_details": [
+          {
+            "label": "رحلة سفاري",
+            "value": "سعر المنظم"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من سفاجا ٢٧ كم في الصحرا الشرقية، والطريق داخل في رحلات السفاري.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Umm El-Huwitat",
+        "location_label": "27 km inland from Safaga, Red Sea",
+        "short_intro": "Historic abandoned phosphate mining settlement in the Red Sea mountains visited via desert safaris.",
+        "history_culture": "Historic abandoned phosphate mining settlement in the Red Sea mountains visited via desert safaris. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "رحلة سفاري",
+            "value": "سعر المنظم"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "مهجورة",
+      "مناجم",
+      "سفاري",
+      "تصوير"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "الجزيرة: قرية لا يسكنها أحد",
+        "source_url": "https://www.aljazeera.net/misc/2024/12/21/%d9%82%d8%b1%d9%8a%d8%a9-%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d9%84%d8%a7-%d9%8a%d8%b3%d9%83%d9%86%d9%87%d8%a7-%d8%a3%d8%ad%d8%af-%d8%a3%d9%85-%d8%a7%d9%84%d8%ad%d9%88%d9%8a%d8%b7%d8%a7%d8%aa",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "bahnasa",
+    "governorate_slug": "minya",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.545,
+    "longitude": 30.655,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 32,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "البهنسا",
+        "location_label": "المنيا · بني مزار، ١٥ كم شمال غرب",
+        "short_intro": "قرية على تلال أثرية وجبانات قديمة، وفيها مولد للأولياء بيجيب زوار كل سنة.",
+        "history_culture": "البهنسا معروفة بجباناتها وتلالها الأثرية، وفيها مقابر من العصر الإسلامي ومقامات أولياء.\n\nوزارة السياحة والآثار بتعتبرها موقع مفتوح للزيارة، وفيه خطة لتطوير المنطقة كمقصد للسياحة الدينية والثقافية.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "طول السنة",
+        "price_display": "الدخول: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "١٥ كم شمال غرب بني مزار، ونحو ٣ كم من الطريق الصحراوي الغربي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Bahnasa (Oxyrhynchus)",
+        "location_label": "Beni Mazar, Minya Governorate",
+        "short_intro": "Archaeological mounds and historic Islamic shrines attracting cultural and heritage visitors.",
+        "history_culture": "Archaeological mounds and historic Islamic shrines attracting cultural and heritage visitors. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "مقامات",
+      "مولد",
+      "مشي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "وزارة السياحة والآثار: مقابر البهنسا",
+        "source_url": "https://egymonuments.gov.eg/ar/archaeological-sites/al-bahnasa-tombs/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "محافظة المنيا: البهنسا",
+        "source_url": "http://www.minia.gov.eg/New_Tourism/default.aspx",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "deir-el-bersha",
+    "governorate_slug": "minya",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 27.752,
+    "longitude": 30.903,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 33,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "دير البرشا",
+        "location_label": "المنيا · ملوي، الضفة الشرقية للنيل",
+        "short_intro": "قرية قديمة على الضفة الشرقية، بيطل عليها مقابر منحوتة في الجبل ودير قديم.",
+        "history_culture": "القرية على الضفة الشرقية للنيل قصاد ملوي، واسمها جاي من الدير القريب منها.\n\nفي الجبل فوقها مقابر منحوتة في الصخر لولاة أقاليم من الدولة الوسطى، وفيها كنيسة الأنبا بيشوي.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الدخول: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من ملوي بالضفة المقابلة، أو بالطريق من شرق النيل.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Deir El-Bersha",
+        "location_label": "Mallawi East Bank, Minya",
+        "short_intro": "East-bank Nile village overlooking Middle Kingdom rock-cut tombs and an ancient Coptic monastery.",
+        "history_culture": "East-bank Nile village overlooking Middle Kingdom rock-cut tombs and an ancient Coptic monastery. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "أديرة",
+      "نيل",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/deir-el-bersha-1.jpg",
+        "alt_ar": "دير البرشا — صورة موثّقة 1",
+        "alt_en": "Deir El-Bersha — verified photograph 1",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DeirBershaAnbaBishoi.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "ويكيبيديا: دير البرشا",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%B1_%D8%A7%D9%84%D8%A8%D8%B1%D8%B4%D8%A7_(%D9%82%D8%B1%D9%8A%D8%A9)",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الدستور: قرية دير البرشا",
+        "source_url": "https://www.dostor.org/4795649",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "harrania",
+    "governorate_slug": "giza",
+    "category_slug": "handicrafts",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.972,
+    "longitude": 31.163,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 34,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الحرانية",
+        "location_label": "الجيزة · على طريق سقارة السياحي",
+        "short_intro": "قرية السجاد والكليم: مركز رمسيس ويصا واصف الفني من خمسينيات القرن الماضي.",
+        "history_culture": "رمسيس ويصا واصف عمل مركز فني في القرية درّب فيه فلاحين على نسج السجاد والكليم، وسجاد الحرانية وصل متاحف عالمية.\n\nالقرية بقت مقصد لآلاف السائحين سنويًا، والورش والمركز مفتوحين للزيارة.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة المركز: السعر يتأكد من المركز",
+        "price_details": [
+          {
+            "label": "زيارة المركز",
+            "value": "السعر يتأكد من المركز"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من القاهرة على طريق سقارة السياحي، نحو ٣٠ كم جنوب غرب.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Harraniya (Wissa Wassef Centre)",
+        "location_label": "Saqqara Tourist Road, Giza",
+        "short_intro": "Home to the world-famous Ramses Wissa Wassef Art Centre for natural-dyed handwoven tapestries since the 1950s.",
+        "history_culture": "Home to the world-famous Ramses Wissa Wassef Art Centre for natural-dyed handwoven tapestries since the 1950s. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة المركز",
+            "value": "السعر يتأكد من المركز"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "سجاد",
+      "كليم",
+      "حرف يدوية",
+      "ورش"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "المصري اليوم: الحرانية قرية السجاد",
+        "source_url": "https://www.almasryalyoum.com/news/details/3586872",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "BBC عربي: سجاد الحرانية",
+        "source_url": "https://www.bbc.com/arabic/multimedia/2014/08/140823_egypt_carpets_makers",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "fuwwah",
+    "governorate_slug": "kafr-el-sheikh",
+    "category_slug": "handicrafts",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 31.203,
+    "longitude": 30.549,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 35,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "فوه",
+        "location_label": "كفر الشيخ · على فرع رشيد",
+        "short_intro": "مدينة المساجد: نحو ٣ آلاف نول لصناعة السجاد والكليم والجوبلان.",
+        "history_culture": "فوه من المدن التاريخية في كفر الشيخ، وفيها مساجد قديمة ومتحف مفتوح، وبتتلقب بـ«مدينة المساجد».\n\nالحرفة الأساسية فيها السجاد والكليم والجوبلان، وفيها نحو ٣ آلاف نول، وفود سياحية أمريكية وأوروبية بتزورها.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة الورش: السعر يتأكد من الورش",
+        "price_details": [
+          {
+            "label": "زيارة الورش",
+            "value": "السعر يتأكد من الورش"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "على فرع رشيد في كفر الشيخ، من القاهرة نحو ١٥٠ كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Fuwwah",
+        "location_label": "Rosetta Nile Branch, Kafr El-Sheikh",
+        "short_intro": "Historic Delta town of mosques and roughly 3,000 traditional handlooms weaving kilim and gobelin carpets.",
+        "history_culture": "Historic Delta town of mosques and roughly 3,000 traditional handlooms weaving kilim and gobelin carpets. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة الورش",
+            "value": "السعر يتأكد من الورش"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "سجاد",
+      "مساجد",
+      "حرف يدوية",
+      "تراث"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: فوه التاريخية",
+        "source_url": "https://www.youm7.com/story/2024/5/16/%D9%81%D9%88%D9%87-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D8%A3%D9%87%D9%85-%D9%85%D8%AF%D9%86-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%83%D9%81%D8%B1%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%AA%D9%85%D8%AA%D9%84%D9%83-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8B%D8%A7-%D9%88%D8%AA%D8%B9%D8%AA%D8%A8%D8%B1/6577038",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "محافظة كفر الشيخ: مدينة فوه",
+        "source_url": "https://kfs.gov.eg/ar-fuwah/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "shakshouk",
+    "governorate_slug": "fayoum",
+    "category_slug": "lakes",
+    "environment_type": "nature",
+    "cost_tier": "free",
+    "price_verified": false,
+    "latitude": 29.464,
+    "longitude": 30.713,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 36,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "شكشوك",
+        "location_label": "الفيوم · على بحيرة قارون",
+        "short_intro": "قرية صيادين على بحيرة قارون، بتشتغل في الصيد وتقشير الجمبري.",
+        "history_culture": "شكشوك قرية على أطراف بحيرة قارون، وأهلها بيعتمدوا على الصيد وتقشير الجمبري.\n\nالقرية فقيرة ومفيش فيها خدمات سياحية، والزيارة ليها مش تجربة منظمة، لكن مناظر القوارب والبحيرة هي الحكاية.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: مفيش تسعير",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من الفيوم، على بحيرة قارون.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Shakshouk Village",
+        "location_label": "Lake Qarun Shore, Fayoum",
+        "short_intro": "Lakeside fishing community along Lake Qarun known for traditional boats and fresh lake catch.",
+        "history_culture": "Lakeside fishing community along Lake Qarun known for traditional boats and fresh lake catch. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Free entry (pre-booking may apply where noted)",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "بحيرة",
+      "صيد",
+      "جمبري",
+      "قوارب"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "المصري اليوم: شكشوك",
+        "source_url": "https://www.almasryalyoum.com/news/details/4179056",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الجزيرة: قرية ترتزق من تقشير الجمبري",
+        "source_url": "https://www.aljazeera.net/misc/2019/8/20/%d9%82%d8%b1%d9%8a%d8%a9-%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%aa%d8%b1%d8%aa%d8%b2%d9%82-%d9%85%d9%86-%d8%aa%d9%82%d8%b4%d9%8a%d8%b1-%d8%a7%d9%84%d8%ac%d9%85%d8%a8%d8%b1%d9%8a",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "heesa",
+    "governorate_slug": "aswan",
+    "category_slug": "rural-villages",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 24.028,
+    "longitude": 32.878,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 37,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "جزيرة هيسا",
+        "location_label": "أسوان · جزيرة نوبية بين السد العالي وخزان أسوان",
+        "short_intro": "جزيرة نوبية قديمة جنب معبد فيلة، بيوصلها مركب من أسوان.",
+        "history_culture": "هيسا من أقدم الجزر النوبية، وقريبة من فيلة، وأهلها لسه عايشين على الزراعة والضيافة.\n\nالجزيرة بتستقبل زوار بيقعدوا في بيوت ضيافة نوبية، والوصول ليها بالمركب.",
+        "facilities": "بيوت ضيافة نوبية",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الإقامة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "بالمركب من أسوان، جنب معبد فيلة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Heesa Island",
+        "location_label": "Between Old Aswan Dam & High Dam, Aswan",
+        "short_intro": "Ancient Nubian granite island beside Philae Temple accessible only by boat.",
+        "history_culture": "Ancient Nubian granite island beside Philae Temple accessible only by boat. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Accommodation / Visits: check official destination channels listed in links.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الإقامة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "نوبة",
+      "جزيرة",
+      "مركب",
+      "بيوت ضيافة"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "ويكيبيديا: جزيرة هيسا",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9_%D9%87%D9%8A%D8%B3%D8%A7",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الأهرام: هيسا النوبية",
+        "source_url": "https://gate.ahram.org.eg/daily/news/205563/1179/1014972/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9/%C2%AB%D9%87%D9%8A%D8%B3%D8%A7%C2%BB-%D8%A7%D9%84%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B0%D9%83%D8%B1%D8%A9-%D8%A8%D9%83%D9%86%D8%B2-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9.aspx",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "allaki",
+    "governorate_slug": "aswan",
+    "category_slug": "nature-reserves",
+    "environment_type": "adventure",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 22.9,
+    "longitude": 33.15,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 38,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "وادي العلاقي",
+        "location_label": "أسوان · ١٨٠ كم جنوب أسوان، شرق بحيرة ناصر",
+        "short_intro": "محمية صحراوية وقرية عبابدة وبشارية، والدخول ليها بتصريح.",
+        "history_culture": "وادي العلاقي محمية طبيعية على شرق بحيرة ناصر، والقرية اتبنت سنة ١٩٩١ لتوطين العبابدة والبشارية.\n\nأهلها بيرعوا جمال وأغنام وبيزرعوا زراعة محدودة، والمحمية فيها نحو ٩٢ نوع نبات ومناجم ذهب قديمة.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "الدخول: بتصريح، مفيش تسعير معلن",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "بتصريح، مفيش تسعير معلن"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "١٨٠ كم جنوب أسوان، والدخول بتصريح وتنسيق أمني قبل التحرك.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Wadi Allaqi Biosphere Reserve",
+        "location_label": "180 km South of Aswan, East of Lake Nasser",
+        "short_intro": "Protected desert biosphere reserve and Ababda/Bishari settlement requiring prior access permits.",
+        "history_culture": "Protected desert biosphere reserve and Ababda/Bishari settlement requiring prior access permits. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "الدخول",
+            "value": "بتصريح، مفيش تسعير معلن"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "محمية",
+      "بدو",
+      "صحراء",
+      "تصريح"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "جهاز شئون البيئة: محمية وادي العلاقي",
+        "source_url": "https://www.eeaa.gov.eg/Topics/85/36/65/Details",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "صدى البلد: قرية وادي العلاقي",
+        "source_url": "https://www.elbalad.news/4148044",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "edfina",
+    "governorate_slug": "beheira",
+    "category_slug": "agricultural-farms",
+    "environment_type": "nature",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 31.298,
+    "longitude": 30.517,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 39,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "إدفينا",
+        "location_label": "البحيرة · على فرع رشيد",
+        "short_intro": "قرية عند قناطر إدفينا (١٩٥١)، حواليها ٧ حدائق ومزارع موالح على ١٠٠ فدان.",
+        "history_culture": "قناطر إدفينا اتبنت عشان تمنع إهدار مياه النيل في البحر وقت الفيضان، وافتتحها النحاس باشا سنة ١٩٥١.\n\nحواليها ٧ حدائق ومزارع موالح على نحو ١٠٠ فدان، والمكان بقى من معالم البحيرة.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "على فرع رشيد في البحيرة، من القاهرة نحو ١٨٠ كم.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Edfina",
+        "location_label": "Rosetta Nile Branch, Beheira",
+        "short_intro": "Riverside village around the 1951 Edfina Barrages surrounded by 100 feddans of citrus orchards.",
+        "history_culture": "Riverside village around the 1951 Edfina Barrages surrounded by 100 feddans of citrus orchards. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "قناطر",
+      "حدائق",
+      "موالح",
+      "نيل"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "محافظة البحيرة: قناطر إدفينا",
+        "source_url": "http://behira.gov.eg/Public/AttractionDetails.aspx?id=28",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "اليوم السابع: قناطر إدفينا",
+        "source_url": "https://www.youm7.com/story/2024/6/18/%D9%87%D9%86%D8%A7-%D9%82%D9%86%D8%A7%D8%B7%D8%B1-%D8%A5%D8%AF%D9%81%D9%8A%D9%86%D8%A7-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D9%8A%D8%B1%D8%A9-%D8%A7%D9%81%D8%AA%D8%AA%D8%AD%D9%87%D8%A7-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B4%D8%A7/6612308",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "sanur",
+    "governorate_slug": "beni-suef",
+    "category_slug": "nature-reserves",
+    "environment_type": "adventure",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 28.7167,
+    "longitude": 31.0167,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 40,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "سنور",
+        "location_label": "بني سويف · شرق النيل، بوابة وادي سنور",
+        "short_intro": "قرية شرق النيل، وفيها بداية وادي سنور اللي فيه واحد من أقدم الكهوف في العالم.",
+        "history_culture": "قرية سنور في مركز بني سويف شرق النيل، وفيها بداية الوادي المؤدي لكهف وادي سنور.\n\nالكهف اتحول لمحمية طبيعية بقرار رئيس الوزراء سنة ١٩٩٢، ومن أقدم كهوف العالم.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول المحمية: السعر يتأكد من المحمية",
+        "price_details": [
+          {
+            "label": "دخول المحمية",
+            "value": "السعر يتأكد من المحمية"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من بني سويف شرق النيل نحو ٢٠٠ كم من القاهرة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Wadi Sannur Cave & Village",
+        "location_label": "East Nile Desert, Beni Suef",
+        "short_intro": "Village gateway to Wadi Sannur Cave Protectorate, one of the oldest alabaster stalactite caves known.",
+        "history_culture": "Village gateway to Wadi Sannur Cave Protectorate, one of the oldest alabaster stalactite caves known. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول المحمية",
+            "value": "السعر يتأكد من المحمية"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "كهف",
+      "محمية",
+      "جبل",
+      "مشي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "صدى البلد: قرية سنور",
+        "source_url": "https://www.elbalad.news/4134328",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "ويكيبيديا: محمية كهف وادي سنور",
+        "source_url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%85%D9%8A%D8%A9_%D9%83%D9%87%D9%81_%D9%88%D8%A7%D8%AF%D9%8A_%D8%B3%D9%86%D9%88%D8%B1",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "abydos",
+    "governorate_slug": "sohag",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 26.185,
+    "longitude": 31.9189,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 41,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "العرابة المدفونة",
+        "location_label": "سوهاج · ٦٠ كم من مدينة سوهاج",
+        "short_intro": "قرية على أرض أبيدوس القديمة، وفيها معبد سيتي الأول والمقابر الملكية.",
+        "history_culture": "أبيدوس كانت مركز عبادة أوزوريس، وأهل القرية لسه عايشين حوالين أرضها الأثرية.\n\nفيها معبد سيتي الأول بنقوشه، والمقابر الملكية، والمكان مفتوح للزيارة ضمن مواقع وزارة السياحة والآثار.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "٦٠ كم من مدينة سوهاج، على الطريق الصحراوي الغربي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Araba Al-Madfuna (Abydos)",
+        "location_label": "60 km South of Sohag",
+        "short_intro": "Rural village surrounding ancient Abydos, the Temple of Seti I, and Egypt’s earliest royal necropolis.",
+        "history_culture": "Rural village surrounding ancient Abydos, the Temple of Seti I, and Egypt’s earliest royal necropolis. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "معبد",
+      "مشي",
+      "تراث"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/abydos-1.jpg",
+        "alt_ar": "العرابة المدفونة — صورة موثّقة 1",
+        "alt_en": "Al-Araba Al-Madfuna (Abydos) — verified photograph 1",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Abydos,_Egypt.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "بوابة الأهرام: عرابة أبيدوس",
+        "source_url": "https://gate.ahram.org.eg/News/4804411.aspx",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "ويكيبيديا: أبيدوس",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%8A%D8%AF%D9%88%D8%B3",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "bashandi",
+    "governorate_slug": "new-valley",
+    "category_slug": "handicrafts",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.545,
+    "longitude": 29.295,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 42,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "البشندي",
+        "location_label": "الوادي الجديد · الداخلة، مركز بلاط",
+        "short_intro": "قرية في الداخلة جمعت بين مقبرة أثرية وصناعة سجاد وحرير.",
+        "history_culture": "البشندي فيها مقبرة كيتانوس حاكم البشندي، وكانت محطة حجيج في العصر المملوكي.\n\nالقرية بقت معروفة بصناعة السجاد اليدوي والحرير، وأخدت جائزة التميز الحكومي.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: السعر يتأكد من المكان",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "القاهرة ← الداخلة بالطريق الصحراوي، وبعدها مركز بلاط.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Bashandi",
+        "location_label": "Dakhla Oasis, New Valley",
+        "short_intro": "Oasis village uniting Roman-era tombs with traditional wool carpet and silk handicrafts.",
+        "history_culture": "Oasis village uniting Roman-era tombs with traditional wool carpet and silk handicrafts. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "السعر يتأكد من المكان"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "سجاد",
+      "حرير",
+      "واحة"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/bashandi-1.jpg",
+        "alt_ar": "البشندي — صورة موثّقة 1",
+        "alt_en": "Bashandi — verified photograph 1",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bashandi02OldVillage1.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "اليوم السابع: قرية البشندي",
+        "source_url": "https://www.youm7.com/story/2026/10/17/%D9%85%D9%86-%D9%85%D9%82%D8%A8%D8%B1%D8%A9-%D9%83%D9%8A%D8%AA%D8%A7%D9%86%D9%88%D8%B3-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7-%D9%87%D9%86%D8%AF%D9%89-%D9%82%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%B4%D9%86%D8%AF%D9%8A-%D8%A8%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF/7473766",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "مصراوي: البشندي وصناعة الحرير",
+        "source_url": "https://www.masrawy.com/news/news_regions/details/2025/12/18/2909843/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "al-gara",
+    "governorate_slug": "matrouh",
+    "category_slug": "oases",
+    "environment_type": "adventure",
+    "cost_tier": "free",
+    "price_verified": false,
+    "latitude": 29.6167,
+    "longitude": 26.5167,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 43,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الجارة",
+        "location_label": "مطروح · أقصى الجنوب الغربي، على حدود سيوة",
+        "short_intro": "أصغر واحة مصرية: نحو ٧٢٠ نفس أمازيغ، وأهلها بيتكلموا الأمازيغية.",
+        "history_culture": "الجارة أو قارة أم الصغير من أصغر الواحات المصرية، وقايمة في عمق الصحرا على حدود سيوة.\n\nأهلها أمازيغ بيتكلموا الأمازيغية، وفضلوا معزولين زمان، ومعروفين بالثراء المعماري في بيوتهم.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: مفيش تسعير",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "على طريق صحراوي طويل من سيوة، نحو ٣٠٠ كم، والطريق بيتأهل تدريجيًا.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Qaret Umm El-Saghir (Al-Gara)",
+        "location_label": "Eastern Edge of Siwa Depression, Matrouh",
+        "short_intro": "Egypt’s smallest inhabited Amazigh oasis home to roughly 720 residents atop a limestone mesa.",
+        "history_culture": "Egypt’s smallest inhabited Amazigh oasis home to roughly 720 residents atop a limestone mesa. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Free entry (pre-booking may apply where noted)",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "واحة",
+      "أمازيغ",
+      "بدو",
+      "منعزلة"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/al-gara-1.jpg",
+        "alt_ar": "الجارة — صورة موثّقة 1",
+        "alt_en": "Qaret Umm El-Saghir (Al-Gara) — verified photograph 1",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:UmmSugheirFountain.jpg",
+        "is_cover": true
+      },
+      {
+        "url": "/images/destinations/al-gara-2.jpg",
+        "alt_ar": "الجارة — صورة موثّقة 2",
+        "alt_en": "Qaret Umm El-Saghir (Al-Gara) — verified photograph 2",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:UmmSugheirHill.jpg",
+        "is_cover": false
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "أهل مصر: جارة أم الصغير",
+        "source_url": "https://ahlmasrnews.com/news/press-investigations/1054634/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "صدى البلد: واحة الجارة",
+        "source_url": "https://www.elbalad.news/6359111",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الأهرام: واحة الجارة",
+        "source_url": "https://gate.ahram.org.eg/daily/news/204864/1179/943213/",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "ganah",
+    "governorate_slug": "new-valley",
+    "category_slug": "desert-destinations",
+    "environment_type": "adventure",
+    "cost_tier": "free",
+    "price_verified": false,
+    "latitude": 25.19,
+    "longitude": 30.52,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 44,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "جناح",
+        "location_label": "الوادي الجديد · ٤٠ كم جنوب الخارجة",
+        "short_intro": "قرية مدفونة في الرمل، فاضل فيها مزارع واحد وأهلها بيرجعوا يفلحوا الأرض.",
+        "history_culture": "جناح اتسابت، وفاضل فيها مزارع واحد، وأهلها بيرجعوا يفلحوا الأرض والنخيل لسه واقف.\n\nبيوت القرية مدفونة في الرمل، وفيها أطلال المسجد، والوصول آخر جزء منه مدق رملي غير ممهد.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة: مفيش تسعير",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "٤٠ كم جنوب الخارجة، أسفلت بعدين مدق رملي غير ممهد.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Ganah Village",
+        "location_label": "40 km South of Kharga, New Valley",
+        "short_intro": "Sand-encroached desert village where palms and resilient farming families reclaim the dunes.",
+        "history_culture": "Sand-encroached desert village where palms and resilient farming families reclaim the dunes. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Free entry (pre-booking may apply where noted)",
+        "price_details": [
+          {
+            "label": "زيارة",
+            "value": "مفيش تسعير"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "مهجورة",
+      "رمل",
+      "نخيل",
+      "تصوير"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "الوطن: القرية المدفونة",
+        "source_url": "https://www.elwatannews.com/news/details/6389240",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "medamud",
+    "governorate_slug": "luxor",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.735,
+    "longitude": 32.709,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 45,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الدامود",
+        "location_label": "الأقصر · نحو ٥ كم شمال شرق المدينة",
+        "short_intro": "قرية على معبد مونت، الإله الحربي في طيبة القديمة.",
+        "history_culture": "الدامود فيها معبد مونت، إله الحرب عند المصريين القدماء، وكانت امتداد لطيبة القديمة.\n\nالقرية زراعية حوالين المعبد، والموقع مفتوح للزيارة ضمن مواقع الآثار.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٥ كم شمال شرق الأقصر.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Al-Medamud",
+        "location_label": "5 km Northeast of Luxor",
+        "short_intro": "Rural settlement built around the ancient Temple of Montu overlooking Upper Egyptian fields.",
+        "history_culture": "Rural settlement built around the ancient Temple of Montu overlooking Upper Egyptian fields. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "معبد",
+      "مشي",
+      "تراث"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/medamud-1.jpg",
+        "alt_ar": "الدامود — صورة موثّقة 1",
+        "alt_en": "Al-Medamud — verified photograph 1",
+        "author": "anonymous",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Medamud._Temple_of_Montu._Eastern_portal_of_the_northern_kiosk_01.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "الوطن: المدامود",
+        "source_url": "https://www.elwatannews.com/news/details/4889522",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "ويكيبيديا: المدامود",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D9%85%D9%88%D8%AF",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "arment",
+    "governorate_slug": "luxor",
+    "category_slug": "rural-villages",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.6167,
+    "longitude": 32.5333,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 46,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "أرمنت",
+        "location_label": "الأقصر · نحو ٩ كم جنوب المدينة",
+        "short_intro": "قرية على الضفة الغربية، حواليها جزيرة نيلية ومعبد مونت بأرمنت.",
+        "history_culture": "أرمنت من أقدم مدن الصعيد، وكانت مركز عبادة مونت، وفيها معبد أرمنت الحيط.\n\nالقرية زراعية، وحواليها جزيرة نيلية، والمنطقة فيها آثار بترجع لعصور مختلفة.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٩ كم جنوب الأقصر، على الضفة الغربية للنيل.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Armant",
+        "location_label": "9 km South of Luxor, West Bank",
+        "short_intro": "Agricultural Nile-bank town surrounded by river islands and the remains of the Temple of Montu.",
+        "history_culture": "Agricultural Nile-bank town surrounded by river islands and the remains of the Temple of Montu. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "نيل",
+      "جزيرة",
+      "زراعة"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/arment-1.jpg",
+        "alt_ar": "أرمنت — صورة موثّقة 1",
+        "alt_en": "Armant — verified photograph 1",
+        "author": "Olaf Tausch",
+        "license": "CC BY 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Armant_01.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "الرحالة: أرمنت الحيط",
+        "source_url": "https://al-rahhala.com/%D8%A3%D8%B1%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D8%AD%D9%8A%D8%B7/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "المصري اليوم: أرمنت وآثارها",
+        "source_url": "https://www.almasryalyoum.com/news/details/3352923",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "esna",
+    "governorate_slug": "luxor",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 25.2933,
+    "longitude": 32.5567,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 47,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "إسنا",
+        "location_label": "الأقصر · نحو ٥٥ كم جنوب المدينة",
+        "short_intro": "قرية على النيل، وفيها معبد خنوم بسقفه المزخرف.",
+        "history_culture": "إسنا قايمة على الضفة الغربية للنيل، ومعبد خنوم فيها من أشهر معابد العصر الروماني بسقفه المزخرف.\n\nالقرية نفسها فيها سوق قديم وبيوت على النيل، والوصول ليها سهل من الأقصر.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٥٥ كم جنوب الأقصر على الطريق الزراعي.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Esna",
+        "location_label": "55 km South of Luxor",
+        "short_intro": "Historic Nile town renowned for the Temple of Khnum, traditional caravanserai, and vibrant rural markets.",
+        "history_culture": "Historic Nile town renowned for the Temple of Khnum, traditional caravanserai, and vibrant rural markets. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "معبد",
+      "نيل",
+      "سوق"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/esna-1.jpg",
+        "alt_ar": "إسنا — صورة موثّقة 1",
+        "alt_en": "Esna — verified photograph 1",
+        "author": "Mogad14",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%85%D9%86_%D8%B2%D8%A7%D9%88%D9%8A%D8%A9_%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A9_%D9%84%D8%B3%D9%82%D9%81_%D9%85%D8%B9%D8%A8%D8%AF_%D8%AE%D9%86%D9%88%D9%85_%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D8%B3%D9%86%D8%A7_%D8%A8%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "ويكيبيديا: إسنا",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D9%86%D8%A7",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "beni-hassan",
+    "governorate_slug": "minya",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 27.9297,
+    "longitude": 30.875,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 48,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "بني حسن",
+        "location_label": "المنيا · نحو ٢٠ كم جنوب المدينة",
+        "short_intro": "قرية على الضفة الشرقية، بيطل عليها مقابر منحوتة في الجبل من الدولة الوسطى.",
+        "history_culture": "بني حسن معروفة بمقابرها المنحوتة في الجبل، وهي من أهم مواقع الدولة الوسطى.\n\nالمقابر مفتوحة للزيارة ضمن مواقع وزارة السياحة والآثار، والقرية نفسها زراعية على النيل.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٢٠ كم جنوب المنيا، على الضفة الشرقية للنيل.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Beni Hassan",
+        "location_label": "20 km South of Minya, East Bank",
+        "short_intro": "Nile-side village beneath Middle Kingdom cliff tombs overlooking verdant riverbanks.",
+        "history_culture": "Nile-side village beneath Middle Kingdom cliff tombs overlooking verdant riverbanks. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "مقابر",
+      "جبل",
+      "مشي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "وزارة السياحة والآثار: مقابر بني حسن",
+        "source_url": "https://egymonuments.gov.eg/ar/archaeological-sites/beni-hasan/",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "ويكيبيديا: مقابر بني حسن",
+        "source_url": "https://ar.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D8%A8%D8%B1_%D8%A8%D9%86%D9%8A_%D8%AD%D8%B3%D9%86",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "saqqara-village",
+    "governorate_slug": "giza",
+    "category_slug": "handicrafts",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 29.8713,
+    "longitude": 31.2165,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 49,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "سقارة",
+        "location_label": "الجيزة · هضبة سقارة",
+        "short_intro": "قرية على هضبة سقارة، فيها مدرسة السجاد اليدوي اللي نافست الإيراني والتركي.",
+        "history_culture": "قرية سقارة على الهضبة اللي فيها هرم زوسر والمقابر، وأهلها بيعيشوا على الزراعة والسياحة.\n\nفيها مدرسة للسجاد اليدوي، والتلاميذ بيعملوا سجاد بيتنافس مع الإيراني والتركي.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "زيارة المدرسة: السعر يتأكد من المدرسة",
+        "price_details": [
+          {
+            "label": "زيارة المدرسة",
+            "value": "السعر يتأكد من المدرسة"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "نحو ٣٠ كم جنوب غرب القاهرة، على طريق سقارة.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "Saqqara Village",
+        "location_label": "Saqqara Plateau, Giza",
+        "short_intro": "Historic rural village hosting renowned hand-knotted silk and wool carpet schools near the Step Pyramid.",
+        "history_culture": "Historic rural village hosting renowned hand-knotted silk and wool carpet schools near the Step Pyramid. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "زيارة المدرسة",
+            "value": "السعر يتأكد من المدرسة"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "سجاد",
+      "حرف يدوية",
+      "آثار",
+      "مشي"
+    ],
+    "images": [
+      {
+        "url": "/images/destinations/saqqara-village-1.jpg",
+        "alt_ar": "سقارة — صورة موثّقة 1",
+        "alt_en": "Saqqara Village — verified photograph 1",
+        "author": "Aldisel69",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_picture_of_the_countryside_from_the_village_of_Saqqara_in_Giza_showing_the_step_pyramid_of_Djoser_in_1965.jpg",
+        "is_cover": true
+      }
+    ],
+    "sources": [
+      {
+        "source_name": "الدستور: مدرسة السجاد في سقارة",
+        "source_url": "https://www.dostor.org/5434179",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "الجزيرة: قرية سقارة",
+        "source_url": "https://www.aljazeera.net/misc/2020/2/17/%d9%81%d9%8a-%d9%82%d8%b1%d9%8a%d8%a9-%d8%b3%d9%82%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d9%84%d8%a7%d9%85%d9%8a%d8%b0-%d8%b3%d8%b1",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "slug": "sheikh-ibada",
+    "governorate_slug": "minya",
+    "category_slug": "cultural-heritage",
+    "environment_type": "heritage",
+    "cost_tier": "unannounced",
+    "price_verified": false,
+    "latitude": 27.8108,
+    "longitude": 30.8797,
+    "coordinates_verified": true,
+    "status": "published",
+    "is_featured": false,
+    "featured_order": 999,
+    "display_order": 50,
+    "official_website": null,
+    "facebook_url": null,
+    "instagram_url": null,
+    "phone": null,
+    "last_verified_at": "2026-12-14",
+    "translations": {
+      "ar": {
+        "name": "الشيخ عبادة",
+        "location_label": "المنيا · ملوي، الضفة الشرقية للنيل",
+        "short_intro": "قرية على أطلال أنتينوبوليس، المدينة الرومانية اللي بناها هادريان.",
+        "history_culture": "الشيخ عبادة قايمة على أرض أنتينوبوليس، المدينة اللي أسسها الإمبراطور هادريان على الضفة الشرقية للنيل.\n\nفيها بقايا معابد وأعمدة ومقابر من العصر الروماني والقبطي، والقرية نفسها زراعية حوالين الأطلال.",
+        "facilities": "تختلف المرافق حسب المنطقة ويُنصح بالتنسيق المسبق عند الحاجة.",
+        "best_season": "من أكتوبر إلى أبريل (الموسم المعتدل)",
+        "price_display": "دخول الموقع: السعر يتأكد من الموقع",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "تأكد من مواعيد العمل والتسعير عبر المصادر الرسمية قبل التحرك، واحترم خصوصية السكان المحليين والبيئة الريفية.",
+        "directions": "من ملوي على الضفة الشرقية للنيل.",
+        "opening_hours": "غير معلن رسمياً — يُتأكد من المكان مباشرة"
+      },
+      "en": {
+        "name": "El-Sheikh Ibada (Antinoopolis)",
+        "location_label": "Mallawi East Bank, Minya",
+        "short_intro": "Quiet Upper Egyptian village resting beside the Roman ruins of Antinoopolis founded by Emperor Hadrian.",
+        "history_culture": "Quiet Upper Egyptian village resting beside the Roman ruins of Antinoopolis founded by Emperor Hadrian. Documented from verified regional heritage and official tourism sources listed below.",
+        "facilities": "Basic rural visitor facilities vary by area; pre-coordination is advised.",
+        "best_season": "October to April (mild rural & desert visiting season)",
+        "price_display": "Price Not Announced — verify directly with destination",
+        "price_details": [
+          {
+            "label": "دخول الموقع",
+            "value": "السعر يتأكد من الموقع"
+          }
+        ],
+        "visitor_advice": "Verify seasonal access hours and fees directly via official links before traveling, and respect local communities and natural habitats.",
+        "directions": "Accessible via governorate regional roads; see verified GPS coordinates and interactive map below.",
+        "opening_hours": "Not officially announced — verify directly with destination"
+      }
+    },
+    "experiences_tags": [
+      "آثار",
+      "روماني",
+      "نيل",
+      "مشي"
+    ],
+    "images": [],
+    "sources": [
+      {
+        "source_name": "المعرفة: الشيخ عبادة، ملوي",
+        "source_url": "https://www.marefa.org/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A8%D8%A7%D8%AF%D8%A9%D8%8C_%D9%85%D9%84%D9%88%D9%8A",
+        "verified_at": "2026-12-14"
+      },
+      {
+        "source_name": "ويكيبيديا: أنطينوبوليس",
+        "source_url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AA%D9%8A%D9%86%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3",
+        "verified_at": "2026-12-14"
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --font-arabic: "Cairo", system-ui, -apple-system, sans-serif;
+    --font-display: "Cormorant Garamond", "Cairo", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --tawaf-forest: #183D35;
+    --tawaf-copper: #C18A45;
+    --tawaf-ivory: #F7F4EC;
+  }
+
+  html {
+    font-family: var(--font-arabic);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-display-editorial {
+  font-family: "Cormorant Garamond", "Cairo", Georgia, serif;
+}
+
+.font-tabular {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet custom theme integration */
+.leaflet-container {
+  font-family: "Cairo", system-ui, sans-serif;
+  z-index: 1;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.86) contrast(1.06) saturate(0.88);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(24, 61, 53, 0.16);
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background-color: #142521;
+  color: #EDF2EF;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+}
